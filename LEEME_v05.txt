@@ -1,0 +1,4 @@
+NormaCL v0.5 BETA — Derecho laboral
+Subir los cuatro archivos del ZIP a la raíz del repositorio. Reemplazar biblioteca.html, conservar DS594.json, DS44.json, Ley16744.json, index.html, sw.js e iconos. No subir el ZIP. Abrir biblioteca.html desde GitHub Pages.
+Código del Trabajo: extracción automática no cotejada artículo por artículo. Versión indicada 23-07-2026, fin 14-03-2027. Consultar BCN y PDF para verificar vigencia y notas. No hay IA ni API.
+Commit: NormaCL v0.5 BETA - Integracion Codigo del Trabajo
