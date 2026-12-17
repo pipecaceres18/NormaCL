@@ -1,0 +1,7 @@
+NormaCL v0.3 BETA – Biblioteca normativa independiente
+1. Extraer ZIP. Subir biblioteca.html, DS594.json y DTO-594_29-ABR-2000.pdf a la raíz del repositorio NormaCL. No reemplazar index.html ni sw.js. No subir ZIP.
+2. Commit: NormaCL v0.3 BETA - Biblioteca normativa local DS 594
+3. Una vez publicado, abrir https://pipecaceres18.github.io/NormaCL/biblioteca.html
+4. El buscador es una página experimental, no una actualización de la PWA estable ni un sistema de IA. No utiliza API, no requiere servidor adicional. El PDF se solicita solo al abrirlo. Los resultados son extractos candidatos y no una respuesta jurídica personalizada.
+5. Fuente: Ley Chile – Biblioteca del Congreso Nacional; PDF aportado por el usuario, generado 17/12/2026, versión indicada 16/01/2026. Se incluye copia original sin modificaciones, para uso no comercial, con atribución. No hay verificación automática de vigencia. La extracción del texto principal se realizó por coordenadas y separación automática de encabezados de artículo; conserva notas y títulos contiguos como contexto y no todas las anotaciones marginales. Tablas y fórmulas en imagen no indexadas; se señalan páginas de consulta. No utilizar la extracción como sustituto del PDF oficial. No se realizaron extracciones masivas de BCN.
+6. No subir datos personales ni claves. Antes de una actualización pública definitiva, validar contenido y funcionamiento.
