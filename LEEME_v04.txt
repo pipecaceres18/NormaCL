@@ -1,0 +1,5 @@
+NormaCL v0.4 BETA – Biblioteca multidocumental
+
+Subir los cinco archivos biblioteca.html, Ley16744.json, DS44.json y los dos PDF al mismo nivel del repositorio. Reemplazar solo biblioteca.html; conservar DS594.json, su PDF, index.html y sw.js existentes. La demo HTML independiente lleva las tres bases incorporadas. No subirla al repositorio.
+
+Búsqueda por reglas y texto, sin IA ni API. La extracción automática no está revisada íntegramente; las anotaciones marginales y tablas gráficas deben consultarse en los PDF. Versiones indicadas por los PDF, no verificación de vigencia en tiempo real.
