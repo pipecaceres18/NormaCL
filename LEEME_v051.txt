@@ -1,0 +1,23 @@
+NormaCL v0.5.1 BETA — Mejoras de navegación y lectura
+
+CAMBIOS
+- Máximo 3 accesos rápidos en total: búsquedas recientes y sugerencias.
+- Historial local de las últimas 3 consultas, sin duplicados para la misma norma.
+  Se puede borrar desde «Borrar historial». No se envía a un servidor.
+- Texto legal justificado, adaptado al ancho de pantalla, sin los cortes de línea
+  del PDF. Conserva párrafos, listas y marcas de extracto. Las tablas y bloques
+  con columnas mantienen su disposición y permiten desplazamiento horizontal.
+- Se mantienen el verde y la negrita de las respuestas.
+- Sin cambios en los JSON, fuentes, búsqueda normativa ni reglas de resultados.
+
+PUBLICAR EN GITHUB
+1. Descomprimir el ZIP. Reemplazar únicamente biblioteca.html en la raíz del
+   repositorio NormaCL. Este archivo es el mismo nombre que ya existe.
+2. Mantener los cuatro JSON, PDF, index.html, service worker e iconos existentes.
+3. Guardar el commit: NormaCL v0.5.1 BETA - Lectura y accesos rapidos
+4. Esperar la publicación de GitHub Pages y abrir:
+   https://pipecaceres18.github.io/NormaCL/biblioteca.html
+   Si aparece la versión anterior, recargar la página y verificar el indicador v0.5.1.
+
+La biblioteca es informativa y no oficial; no utiliza IA ni verifica vigencia en
+tiempo real. Consultar el PDF y BCN para comprobar el texto.
