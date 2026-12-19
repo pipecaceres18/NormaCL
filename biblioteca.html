@@ -30,7 +30,7 @@ button:disabled{opacity:.56;cursor:not-allowed}button:focus-visible,a:focus-visi
 .actions{gap:8px}.actions .primary,.actions .ai-button{flex:1 1 180px}.chips button:hover,.ai-button:hover{filter:brightness(.96)}
 @media(max-width:520px){.actions .primary,.actions .ai-button{flex:1 1 100%;min-height:46px}.actions #voice,.actions #clear{flex:1}.ai-answer{font-size:1.02rem}}
 @media print{body,body.dark{--answer:#126448;--ink:#334155;--muted:#526174;--paper:#fff;--soft:#f4f4f4;--line:#ddd}.answer-text{color:#126448!important}.ai-info,.ai-access{display:none}}
-</style></head><body><header><div class="head"><div class="logo" aria-hidden="true">⚖</div><div><div class="brand">NormaCL</div><div class="tagline">La legislación chilena al alcance de todos</div></div><button id="theme">Tema</button></div></header><main><div class="eyebrow">v0.6 · Beta prevención y derecho laboral</div><h1>Consulta la normativa chilena</h1><p class="muted">Escribe como hablas. Encuentra artículos del DS 594, Ley 16.744, DS 44 y Código del Trabajo, y consulta sus fundamentos legales.</p><div class="notice" id="status" role="status">Cargando biblioteca…</div><div class="panel"><form id="form"><div class="bar"><label for="q">Tu consulta</label><select id="scope" aria-label="Normativa"><option value="">Todas las normas</option><option value="DS594">DS 594</option><option value="Ley16744">Ley 16.744</option><option value="DS44">DS 44</option><option value="CodigoTrabajo">Código del Trabajo</option></select></div><textarea id="q" required maxlength="500" placeholder="Ej.: Mi jefe no me pasa bototos"></textarea><div class="actions"><button class="primary" id="submit" disabled>Consultar normativa</button><button class="ai-button" id="ask-ai" type="button" disabled>✦ Consultar con IA</button><button id="voice" type="button" hidden>🎙 Dictar</button><button id="clear" type="button">Limpiar</button></div><div id="ai-access" class="ai-access" hidden><label for="ai-code">Código de acceso beta</label><div class="inline ai-code-row"><input id="ai-code" type="password" maxlength="128" minlength="16" autocomplete="off" placeholder="Código privado de prueba"><button id="ai-forget" type="button">Olvidar</button></div><small>Escribe el código y vuelve a pulsar Consultar con IA. No se guarda en el navegador.</small></div><p class="ai-info" id="ai-info">IA pendiente de activar.</p></form><div id="examples" aria-label="Accesos rápidos"></div><p><small>También puedes buscar por norma y artículo (ej.: DS 44 artículo 23).</small></p></div><section id="ai-response" class="panel ai-panel" tabindex="-1" aria-live="polite" hidden></section><section id="results" class="panel" tabindex="-1" aria-live="polite" hidden></section><section class="panel"><h2>Biblioteca disponible</h2><div id="catalog"></div><p class="notice">Fuente: Ley Chile – Biblioteca del Congreso Nacional. Índice independiente de texto extraído automáticamente. Las tablas en imagen, las notas marginales y la fidelidad de la extracción deben comprobarse en el PDF. No se comprueba vigencia en tiempo real ni se consultan servicios web de la BCN.</p></section><footer>NormaCL · Prototipo independiente, no oficial. Buscador local con asistencia de IA opcional (beta). Los extractos y explicaciones no constituyen un dictamen ni una determinación de cumplimiento. No ingreses datos personales. <a href="./index.html">Volver a la versión estable</a></footer></main><script src="ia-config.js"></script><script id="library-data" type="application/json"></script><script>
+</style></head><body><header><div class="head"><div class="logo" aria-hidden="true">⚖</div><div><div class="brand">NormaCL</div><div class="tagline">La legislación chilena al alcance de todos</div></div><button id="theme">Tema</button></div></header><main><div class="eyebrow">v0.6.1 · Beta prevención y derecho laboral</div><h1>Consulta la normativa chilena</h1><p class="muted">Escribe como hablas. Encuentra artículos del DS 594, Ley 16.744, DS 44 y Código del Trabajo, y consulta sus fundamentos legales.</p><div class="notice" id="status" role="status">Cargando biblioteca…</div><div class="panel"><form id="form"><div class="bar"><label for="q">Tu consulta</label><select id="scope" aria-label="Normativa"><option value="">Todas las normas</option><option value="DS594">DS 594</option><option value="Ley16744">Ley 16.744</option><option value="DS44">DS 44</option><option value="CodigoTrabajo">Código del Trabajo</option></select></div><textarea id="q" required maxlength="500" placeholder="Ej.: Mi jefe no me pasa bototos"></textarea><div class="actions"><button class="primary" id="submit" disabled>Consultar normativa</button><button class="ai-button" id="ask-ai" type="button" disabled>✦ Consultar con IA</button><button id="voice" type="button" hidden>🎙 Dictar</button><button id="clear" type="button">Limpiar</button></div><div id="ai-access" class="ai-access" hidden><label for="ai-code">Código de acceso beta</label><div class="inline ai-code-row"><input id="ai-code" type="password" maxlength="128" minlength="16" autocomplete="off" placeholder="Código privado de prueba"><button id="ai-forget" type="button">Olvidar</button></div><small>Escribe el código y vuelve a pulsar Consultar con IA. No se guarda en el navegador.</small></div><p class="ai-info" id="ai-info">IA pendiente de activar.</p></form><div id="examples" aria-label="Accesos rápidos"></div><p><small>También puedes buscar por norma y artículo (ej.: DS 44 artículo 23).</small></p></div><section id="ai-response" class="panel ai-panel" tabindex="-1" aria-live="polite" hidden></section><section id="results" class="panel" tabindex="-1" aria-live="polite" hidden></section><section class="panel"><h2>Biblioteca disponible</h2><div id="catalog"></div><p class="notice">Fuente: Ley Chile – Biblioteca del Congreso Nacional. Índice independiente de texto extraído automáticamente. Las tablas en imagen, las notas marginales y la fidelidad de la extracción deben comprobarse en el PDF. No se comprueba vigencia en tiempo real ni se consultan servicios web de la BCN.</p></section><footer>NormaCL · Prototipo independiente, no oficial. Buscador local con asistencia de IA opcional (beta). Los extractos y explicaciones no constituyen un dictamen ni una determinación de cumplimiento. No ingreses datos personales. <a href="./index.html">Volver a la versión estable</a></footer></main><script src="ia-config.js"></script><script id="library-data" type="application/json"></script><script>
 const $=id=>document.getElementById(id), norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9.]+/g,' ').trim();
 const typo={banios:'banos',banio:'bano',bloqeador:'bloqueador',blokador:'bloqueador',estintor:'extintor',estintores:'extintores',trabajdores:'trabajadores',lavtorios:'lavatorios',potavle:'potable',protecion:'proteccion',jfe:'jefe',rathon:'raton',rraton:'raton',cucarachaz:'cucarachas',roedore:'roedores'};
 // Normalización de familias verbales sin modificar la consulta original.
@@ -212,7 +212,7 @@ function sourceChunks(a){
  return chunks;
 }
 
-const AI_VERSION='normacl-0.6-20261219';
+const AI_VERSION='normacl-0.6.1-20261219';
 function configuredEndpoint(){
  try{const u=new URL(window.NORMACL_AI_ENDPOINT||'');if(u.protocol==='https:'&&u.hostname.endsWith('.workers.dev')&&u.pathname==='/'&&!u.username&&!u.password&&!u.search&&!u.hash)return u.origin}catch{}return '';
 }
@@ -273,9 +273,16 @@ function selectAIChunks(raw,local){
   pick(rs[0]?.c,6);pick(buildAIIndex().find(c=>c.a===a),6);
   for(const x of rs)pick(x.c,6);
  }else{
-  for(const a of priority.slice(0,3))pick(ranked.find(x=>x.c.a===a)?.c);
+  // Enviar primero el mejor pasaje y, si es distinto, la cabecera del artículo prioritario.
+  const first=priority[0];
+  if(first){pick(ranked.find(x=>x.c.a===first)?.c);pick(buildAIIndex().find(c=>c.a===first))}
+  for(const a of priority.slice(1,3))pick(ranked.find(x=>x.c.a===a)?.c);
   for(const x of ranked)pick(x.c);
  }
+ // Mantener reunidas y en orden documental las páginas/segmentos de cada artículo.
+ const groups=new Map();for(const c of chosen)if(!groups.has(c.a))groups.set(c.a,groups.size);
+ const pos=c=>c.id.split(':').slice(-2).map(Number);
+ chosen.sort((x,y)=>groups.get(x.a)-groups.get(y.a)||pos(x)[0]-pos(y)[0]||pos(x)[1]-pos(y)[1]);
  return chosen.map(c=>({id:c.id,text:c.text,normKey:c.a.normKey,article:c.a.articulo+(c.a.transitorio?' transitorio':'' )+(c.a.derogado?' (derogado)':''),page:c.page}));
 }
 function aiSection(title,body){
@@ -284,31 +291,38 @@ function aiSection(title,body){
 function displayAI(data,chunks){
  const area=aiSection('Explicación asistida por IA','Basada en extractos de la biblioteca local. No sustituye la revisión del texto oficial.');
  if(data?.status!=='ok'||!Array.isArray(data.claims)||!data.claims.length||data.claims.length>3){
-  area.append(el('p','No se pudo fundamentar una respuesta con los extractos disponibles. Revisa los resultados de búsqueda o reformula tu pregunta.','notice'));return;
+  const reasons={sin_fundamento:'La IA no encontró fundamento suficiente en los extractos. Revisa los resultados de búsqueda.',cita_no_verificable:'La IA intentó responder, pero una cita no pudo verificarse. No se mostrará una explicación sin respaldo comprobable.',formato_ia:'La IA no devolvió el formato esperado. Puedes volver a intentarlo.'};
+  area.append(el('p',reasons[data?.reason]||'No se pudo fundamentar una respuesta con los extractos disponibles. Revisa los resultados de búsqueda.','notice'));return;
  }
  const valid=new Map(chunks.map(c=>[c.id,c]));
  const trim=s=>s.replace(/\s+/g,' ').trim();
  for(const claim of data.claims){
-  const src=valid.get(claim.ref);
-  if(!src||claim.normKey!==src.normKey||String(claim.article)!==String(src.article)||claim.page!==src.page||typeof claim.text!=='string'||!claim.text.trim()||claim.text.length>650||typeof claim.quote!=='string'||trim(claim.quote).length<25||!trim(src.text).includes(trim(claim.quote))){
-   aiSection('Respuesta de IA no verificable','El buscador normativo permanece disponible. No se mostraron afirmaciones con citas no verificadas.');return;
+  if(typeof claim?.text!=='string'||!claim.text.trim()||claim.text.length>650||!Array.isArray(claim.evidence)||!claim.evidence.length||claim.evidence.length>3){aiSection('Respuesta de IA no verificable','No se mostró una explicación cuyo formato no pudo verificarse.');return}
+  for(const e of claim.evidence){
+   const src=valid.get(e?.ref);
+   if(!src||e.normKey!==src.normKey||String(e.article)!==String(src.article)||e.page!==src.page||typeof e.quote!=='string'||trim(e.quote).length<25||trim(e.quote).length>350||!trim(src.text).includes(trim(e.quote))){
+    aiSection('Respuesta de IA no verificable','El buscador normativo permanece disponible. No se mostraron afirmaciones con citas no verificadas.');return;
+   }
   }
  }
- for(const [i,claim] of data.claims.entries()){
+ for(const claim of data.claims){
   const block=el('article',undefined,'ai-claim');
   block.append(el('p',claim.text,'answer-text ai-answer'));
-  const d=el('details',undefined,'ai-evidence');d.open=true;
-  d.append(el('summary','Fundamento '+(i+1)+' · '+metas[claim.normKey].norma+' · Artículo '+claim.article+' · pág. '+claim.page));
-  d.append(legalText('p',claim.quote,'fulltext ai-quote'));
-  const links=el('div',undefined,'inline');
-  const m=metas[claim.normKey],url=claim.normKey==='CodigoTrabajo'&&claim.article==='10'?'https://www.bcn.cl/leychile/navegar?idNorma=207436&idParte=8511834':m.url_consulta;
-  links.append(link('Fuente BCN ↗',url));
-  if(!$('library-data').textContent.trim())links.append(link('PDF · pág. '+claim.page+' ↗',m.archivo_original+'#page='+claim.page));
-  d.append(links,el('small','Versión de la biblioteca: '+m.version_documento+(m.fin_vigencia_documento?' a '+m.fin_vigencia_documento:'')));
-  block.append(d);area.append(block);
+  for(const e of claim.evidence){
+   const d=el('details',undefined,'ai-evidence');d.open=true;
+   d.append(el('summary',metas[e.normKey].norma+' · Artículo '+e.article+' · pág. '+e.page));
+   d.append(legalText('p',e.quote,'fulltext ai-quote'));
+   const links=el('div',undefined,'inline');
+   const m=metas[e.normKey],url=e.normKey==='CodigoTrabajo'&&e.article==='10'?'https://www.bcn.cl/leychile/navegar?idNorma=207436&idParte=8511834':m.url_consulta;
+   links.append(link('Fuente BCN ↗',url));
+   if(!$('library-data').textContent.trim())links.append(link('PDF · pág. '+e.page+' ↗',m.archivo_original+'#page='+e.page));
+   d.append(links,el('small','Versión de la biblioteca: '+m.version_documento+(m.fin_vigencia_documento?' a '+m.fin_vigencia_documento:'')));
+   block.append(d);
+  }
+  area.append(block);
  }
  if(typeof data.clarification==='string'&&data.clarification.trim())area.append(el('p','Para precisar: '+data.clarification.slice(0,300),'notice'));
- area.append(el('p','Los extractos citados se verificaron por coincidencia de texto; la explicación de la IA puede contener errores. La vigencia no se comprueba en tiempo real.','muted ai-disclaimer'));
+ area.append(el('p','Se comprobó la coincidencia textual de las citas, no la corrección jurídica de la explicación. La IA puede equivocarse; verifica el artículo y su vigencia en BCN.','muted ai-disclaimer'));
 }
 async function askAI(){
  const raw=$('q').value.trim();
@@ -347,13 +361,8 @@ function setupAI(){
 
 const qs=['Somos 25 trabajadores y tenemos un puro baño','Mi jefe no me pasa bototos','En la pega no tenemos agua pa tomar','Cuantos extintores necesito','En la pega hace mucho calor','Tenemos que almorzar en el puesto','Hay mucha bulla en la pega','Apareció un ratón en la pega','En la pega almorzamos en el suelo','Me accidenté camino a la pega','¿Cuándo debemos tener comité paritario?','¿Es obligatoria una matriz de riesgos?','¿Quién debe investigar los accidentes?','Mi contrato dice rotisería, ¿puedo trabajar en la caja?','¿Cuántas horas semanales debo trabajar?','Me echaron de la pega'];const historyKey='normacl-library-recent-v1',validScopes=new Set(['','DS594','Ley16744','DS44','CodigoTrabajo']);
 let recent=[];
-try{
- const saved=JSON.parse(localStorage.getItem(historyKey)||'[]');
- if(Array.isArray(saved))recent=saved.filter(x=>x&&typeof x.query==='string'&&x.query.trim()&&x.query.length<=500&&validScopes.has(x.scope)).slice(0,3);
-}catch(e){}
-function saveRecent(){
- try{if(recent.length)localStorage.setItem(historyKey,JSON.stringify(recent));else localStorage.removeItem(historyKey)}catch(e){}
-}
+try{localStorage.removeItem(historyKey)}catch(e){}
+function saveRecent(){/* Historial temporal en memoria; no se persisten consultas. */}
 function showQuickLinks(){
  const root=$('examples');root.replaceChildren();
  function group(label,entries,isRecent){
@@ -369,7 +378,7 @@ function showQuickLinks(){
   }
   section.append(heading,chips);root.append(section);
  }
- group('Búsquedas recientes (en este navegador)',recent,true);
+ group('Búsquedas recientes (esta sesión)',recent,true);
  const suggestions=qs.filter(q=>!recent.some(x=>norm(x.query)===norm(q))).slice(0,3-recent.length).map(query=>({query}));
  group('Sugerencias de búsqueda',suggestions,false);
 }
@@ -377,7 +386,7 @@ function executeQuery(raw){
  clearAI();
  const query=raw.trim();if(!query)return;
  const scope=$('scope').value;
- recent=[{query,scope},...recent.filter(x=>!(norm(x.query)===norm(query)&&x.scope===scope))].slice(0,3);
+ if(query.length<=500&&!sensitiveQuery(query))recent=[{query,scope},...recent.filter(x=>!(norm(x.query)===norm(query)&&x.scope===scope))].slice(0,3);
  saveRecent();showQuickLinks();render(query);
 }
 showQuickLinks();
