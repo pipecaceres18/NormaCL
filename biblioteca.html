@@ -1,4 +1,4 @@
-<!doctype html><html lang="es-CL"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#103c43"><title>NormaCL · Biblioteca normativa</title><style>
+<!doctype html><html lang="es-CL"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#334155"><title>NormaCL · Biblioteca normativa</title><style>
 :root{color-scheme:light;--bg:#f4f7f5;--paper:#fff;--ink:#17383b;--muted:#516669;--line:#d3dfdc;--accent:#096b61;--soft:#e8f3ee}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}body.dark{color-scheme:dark;--bg:#112322;--paper:#1b3331;--ink:#e5f3ee;--muted:#b7ceca;--line:#425955;--accent:#83d7bd;--soft:#243f3a}header{background:#103c43;color:#fff} .head{max-width:960px;margin:auto;padding:18px 22px;display:flex;align-items:center;gap:13px}.logo{width:44px;height:44px;display:grid;place-items:center;border:1px solid #87b4a9;border-radius:13px;font-size:27px}.brand{font-size:24px;line-height:1.1;font-weight:800;letter-spacing:-.8px}.tagline{font-size:12px;color:#d0e5df}.head button{margin-left:auto;background:transparent;color:white;border:1px solid #7da49f;padding:8px 12px}main{max-width:880px;margin:auto;padding:30px 20px 48px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1.6px;color:var(--accent);font-weight:750}h1{font-size:clamp(30px,5vw,46px);letter-spacing:-1.6px;line-height:1.12;margin:10px 0}h2{font-size:21px;line-height:1.25;margin:0 0 12px}h3{font-size:16px;margin:0 0 6px}p{margin:8px 0 14px}.muted,small{color:var(--muted)}.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px;margin:20px 0;box-shadow:0 5px 22px #12352a08}label{font-weight:650;display:block;margin-bottom:7px}textarea,select,input{width:100%;background:var(--paper);border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:12px;font:inherit}textarea{resize:vertical;min-height:108px}button{font:inherit;cursor:pointer;border-radius:9px;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:10px 14px;font-weight:650}button:focus-visible,a:focus-visible,textarea:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #d79935;outline-offset:3px}.primary{background:#096b61;color:white;border-color:#096b61}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:13px}.actions .primary{flex:1}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{font-size:14px;background:var(--soft);border-color:transparent}.bar{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}.bar select{width:auto;max-width:100%;font-size:14px}.source{border-top:1px solid var(--line);padding-top:12px;margin-top:14px}.source a,a{color:var(--accent);font-weight:650;overflow-wrap:anywhere}.notice{padding:12px 15px;background:var(--soft);border-radius:10px;font-size:13px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.metric{border:1px solid var(--line);border-radius:10px;padding:12px 7px;text-align:center}.metric strong{display:block;font-size:27px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.history-item{display:block;text-align:left;width:100%;margin:8px 0;overflow-wrap:anywhere}.hidden,[hidden]{display:none!important}footer{border-top:1px solid var(--line);padding:17px 0;font-size:12px;color:var(--muted)}@media(max-width:520px){main{padding:22px 14px 35px}.head{padding:14px}.panel{padding:16px}.tagline{max-width:180px}.formgrid{grid-template-columns:1fr}.head button{font-size:13px}.metric{font-size:13px}}@media print{header,form,.chips,#history,#install,#theme,footer,.actions{display:none!important}body{background:white;color:black}.panel{border:0;box-shadow:none}}
 
 /* v0.2.1: jerarquía visual de las respuestas */
@@ -16,7 +16,21 @@
 .fulltext{line-height:1.65}.legal-note{white-space:pre-wrap;text-align:left}
 .legal-columns{white-space:pre;text-align:left;hyphens:none;overflow-wrap:normal;overflow-x:auto;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.82rem;max-width:100%;padding:9px 7px;background:var(--soft);border-radius:7px}
 @media print{#examples{display:none!important}.legal-columns{white-space:pre-wrap;overflow:visible}}
-</style></head><body><header><div class="head"><div class="logo" aria-hidden="true">⚖</div><div><div class="brand">NormaCL</div><div class="tagline">La legislación chilena al alcance de todos</div></div><button id="theme">Tema</button></div></header><main><div class="eyebrow">v0.5.2 · Beta prevención y derecho laboral</div><h1>Busca en la normativa</h1><p class="muted">Escribe como hablas. Busca artículos del DS 594, Ley 16.744, DS 44 y Código del Trabajo y revisa el texto legal que respalda cada resultado.</p><div class="notice" id="status" role="status">Cargando biblioteca…</div><div class="panel"><form id="form"><div class="bar"><label for="q">Tu consulta</label><select id="scope" aria-label="Normativa"><option value="">Todas las normas</option><option value="DS594">DS 594</option><option value="Ley16744">Ley 16.744</option><option value="DS44">DS 44</option><option value="CodigoTrabajo">Código del Trabajo</option></select></div><textarea id="q" required maxlength="500" placeholder="Ej.: Mi jefe no me pasa bototos"></textarea><div class="actions"><button class="primary" id="submit" disabled>Consultar normativa</button><button id="voice" type="button" hidden>🎙 Dictar</button><button id="clear" type="button">Limpiar</button></div></form><div id="examples" aria-label="Accesos rápidos"></div><p><small>También puedes buscar por norma y artículo (ej.: DS 44 artículo 23).</small></p></div><section id="results" class="panel" tabindex="-1" aria-live="polite" hidden></section><section class="panel"><h2>Biblioteca disponible</h2><div id="catalog"></div><p class="notice">Fuente: Ley Chile – Biblioteca del Congreso Nacional. Índice independiente de texto extraído automáticamente. Las tablas en imagen, las notas marginales y la fidelidad de la extracción deben comprobarse en el PDF. No se comprueba vigencia en tiempo real ni se consultan servicios web de la BCN.</p></section><footer>NormaCL · Prototipo independiente, no oficial. No utiliza IA. Los extractos son candidatos de búsqueda y no constituyen un dictamen ni una determinación de cumplimiento. No ingreses datos personales. <a href="./index.html">Volver a la versión estable</a></footer></main><script id="library-data" type="application/json"></script><script>
+
+/* NormaCL 0.6: azul pizarra, menta y blanco hueso */
+:root{--slate:#334155;--mint:#34D399;--bone:#FAF9F6;--bg:#FAF9F6;--paper:#fffefc;--ink:#334155;--muted:#526174;--line:#d3d9df;--accent:#126448;--soft:#e9f4ee;--answer:#126448;--field:#FAF9F6;--focus:#0f766e}
+body.dark{--bg:#1e293b;--paper:#334155;--ink:#FAF9F6;--muted:#d1dce6;--line:#64748b;--accent:#6ee7b7;--soft:#3b4e57;--answer:#34D399;--field:#283548;--focus:#34D399}
+header{background:var(--slate);color:var(--bone);border-bottom:3px solid var(--mint)}
+.head{padding-top:16px;padding-bottom:16px}.logo{border:1px solid #6ee7b7;background:#27384a;color:var(--mint)}.tagline{color:#e0e6ed}.head button{border-color:#aab7c6;color:var(--bone)}
+main{max-width:880px}.panel{box-shadow:0 4px 20px #27364d0b}.eyebrow{letter-spacing:1.1px}
+textarea,select,input{background:var(--field)}.primary{background:var(--mint);color:#203248;border-color:#34D399}.ai-button{background:var(--slate);color:var(--bone);border-color:var(--slate)}body.dark .ai-button{background:#42546b;border-color:#a8bac9}
+button:disabled{opacity:.56;cursor:not-allowed}button:focus-visible,a:focus-visible,textarea:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.ai-info{font-size:13px;color:var(--muted);margin:12px 0 0}.ai-access{margin:14px 0 0;padding:12px;background:var(--soft);border-radius:10px}.ai-code-row{align-items:center}.ai-code-row input{min-width:0;flex:1}.ai-code-row button{flex:none}
+.ai-panel{border-top:4px solid var(--mint)}.ai-claim{padding:12px 0;border-top:1px solid var(--line)}.ai-answer{white-space:pre-line;text-align:justify;hyphens:auto;overflow-wrap:anywhere}.ai-evidence{background:var(--soft);padding:12px;border-radius:10px}.ai-evidence small{display:block;margin-top:7px}.ai-evidence summary{font-size:14px}.ai-quote{border-left:3px solid var(--mint);padding-left:10px}.ai-disclaimer{font-size:12px;margin-bottom:0}
+.actions{gap:8px}.actions .primary,.actions .ai-button{flex:1 1 180px}.chips button:hover,.ai-button:hover{filter:brightness(.96)}
+@media(max-width:520px){.actions .primary,.actions .ai-button{flex:1 1 100%;min-height:46px}.actions #voice,.actions #clear{flex:1}.ai-answer{font-size:1.02rem}}
+@media print{body,body.dark{--answer:#126448;--ink:#334155;--muted:#526174;--paper:#fff;--soft:#f4f4f4;--line:#ddd}.answer-text{color:#126448!important}.ai-info,.ai-access{display:none}}
+</style></head><body><header><div class="head"><div class="logo" aria-hidden="true">⚖</div><div><div class="brand">NormaCL</div><div class="tagline">La legislación chilena al alcance de todos</div></div><button id="theme">Tema</button></div></header><main><div class="eyebrow">v0.6 · Beta prevención y derecho laboral</div><h1>Consulta la normativa chilena</h1><p class="muted">Escribe como hablas. Encuentra artículos del DS 594, Ley 16.744, DS 44 y Código del Trabajo, y consulta sus fundamentos legales.</p><div class="notice" id="status" role="status">Cargando biblioteca…</div><div class="panel"><form id="form"><div class="bar"><label for="q">Tu consulta</label><select id="scope" aria-label="Normativa"><option value="">Todas las normas</option><option value="DS594">DS 594</option><option value="Ley16744">Ley 16.744</option><option value="DS44">DS 44</option><option value="CodigoTrabajo">Código del Trabajo</option></select></div><textarea id="q" required maxlength="500" placeholder="Ej.: Mi jefe no me pasa bototos"></textarea><div class="actions"><button class="primary" id="submit" disabled>Consultar normativa</button><button class="ai-button" id="ask-ai" type="button" disabled>✦ Consultar con IA</button><button id="voice" type="button" hidden>🎙 Dictar</button><button id="clear" type="button">Limpiar</button></div><div id="ai-access" class="ai-access" hidden><label for="ai-code">Código de acceso beta</label><div class="inline ai-code-row"><input id="ai-code" type="password" maxlength="128" minlength="16" autocomplete="off" placeholder="Código privado de prueba"><button id="ai-forget" type="button">Olvidar</button></div><small>Escribe el código y vuelve a pulsar Consultar con IA. No se guarda en el navegador.</small></div><p class="ai-info" id="ai-info">IA pendiente de activar.</p></form><div id="examples" aria-label="Accesos rápidos"></div><p><small>También puedes buscar por norma y artículo (ej.: DS 44 artículo 23).</small></p></div><section id="ai-response" class="panel ai-panel" tabindex="-1" aria-live="polite" hidden></section><section id="results" class="panel" tabindex="-1" aria-live="polite" hidden></section><section class="panel"><h2>Biblioteca disponible</h2><div id="catalog"></div><p class="notice">Fuente: Ley Chile – Biblioteca del Congreso Nacional. Índice independiente de texto extraído automáticamente. Las tablas en imagen, las notas marginales y la fidelidad de la extracción deben comprobarse en el PDF. No se comprueba vigencia en tiempo real ni se consultan servicios web de la BCN.</p></section><footer>NormaCL · Prototipo independiente, no oficial. Buscador local con asistencia de IA opcional (beta). Los extractos y explicaciones no constituyen un dictamen ni una determinación de cumplimiento. No ingreses datos personales. <a href="./index.html">Volver a la versión estable</a></footer></main><script src="ia-config.js"></script><script id="library-data" type="application/json"></script><script>
 const $=id=>document.getElementById(id), norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9.]+/g,' ').trim();
 const typo={banios:'banos',banio:'bano',bloqeador:'bloqueador',blokador:'bloqueador',estintor:'extintor',estintores:'extintores',trabajdores:'trabajadores',lavtorios:'lavatorios',potavle:'potable',protecion:'proteccion',jfe:'jefe',rathon:'raton',rraton:'raton',cucarachaz:'cucarachas',roedore:'roedores'};
 // Normalización de familias verbales sin modificar la consulta original.
@@ -177,8 +191,160 @@ function search(raw){
  const rank=indexed.filter(({a})=>allowed(a)&&!a.transitorio&&!a.derogado&&!a.id.startsWith("decreto ")).map(({a,set})=>{const hits=informative.filter(t=>set.has(t));const v=hits.reduce((sum,t)=>sum+Math.log(1+library.length/(1+(df.get(t)||0))),0);return {a,v,hits}}).filter(x=>x.hits.length>=2&&x.v>=5||x.hits.length===1&&technical.has(x.hits[0])&&x.v>=2.8).sort((a,b)=>b.v-a.v);
  return {items:rank.map(x=>x.a).slice(0,8),matching,query:terms};
 }
-function render(raw){const r=$('results');r.replaceChildren();r.hidden=false;r.append(el('h2','Resultado de consulta'),el('p',raw,'muted'));const s=search(raw);last=s.items;if(!last.length){r.append(el('p','No encontré coincidencias suficientemente relevantes. Describe la situación con más detalle (qué ocurre y en qué condiciones) o consulta el texto oficial. La biblioteca contiene DS 594, Ley 16.744, DS 44 y Código del Trabajo; esto no significa que no exista una disposición aplicable.','answer-text'));r.append(link('Buscar en Ley Chile ↗','https://www.bcn.cl/leychile/'));r.focus();return}r.append(el('div',s.focus&&last.length===1?'Artículo pertinente · extracto de la norma':'Artículos candidatos · no es una interpretación jurídica','eyebrow'));if(s.matching.length){r.append(el('p','Materias identificadas: '+s.matching.map(t=>t[0]).join(' · '),'muted'));for(const t of s.matching)r.append(el('p','Para precisar: '+t[3],'notice'))}r.append(el('p',s.focus&&last.length===1?'Se muestra la disposición específica del texto legal.':`${last.length} coincidencias priorizadas. El fragmento destacado se recupera del documento, no es una respuesta generada por IA.`,'muted'));const list=el('div');r.append(list);let shown=0;function add(){for(const a of last.slice(shown,shown+4)){const card=el('article',undefined,'resultcard');card.append(el('h3',metas[a.normKey].norma+' · Artículo '+a.articulo+(a.transitorio?' transitorio':'')));const meta=metas[a.normKey];const ext=excerpt(a,s.query,s.focus);if(a.normKey==='CodigoTrabajo'&&['22','22 bis'].includes(a.id))card.append(el('p','Atención: la Nota del artículo indica reducción gradual de la Ley 21.561. Desde 26/04/2026 y hasta 25/04/2028, el límite ordinario general es 42 horas semanales; las 40 horas rigen desde 26/04/2028, sin perjuicio de regímenes especiales. Ver nota editorial en el texto y verificar vigencia.','warning'));if(meta.fin_vigencia_documento)card.append(el('p','Fin de vigencia de esta versión según PDF: '+meta.fin_vigencia_documento+'. Verificar versión aplicable en BCN.','badge'));card.append(el('div','Extracto de texto'+(ext.numbers?.length?' · '+(ext.numbers.length===1?'Numeral ':'Numerales ')+ext.numbers.join(', '):'')+' · pág. '+(ext.pageLabel||ext.page),'badge'),legalText('p',ext.text,'answer-text excerpt'));if(a.paginas_con_imagen.length)card.append(el('p','Este artículo contiene tablas o fórmulas gráficas no indexadas. Abre el PDF original, páginas '+a.paginas_con_imagen.join(', ')+'.','warning'));const d=el('details');d.append(el('summary','Ver texto extraído y páginas'));for(const seg of a.segmentos){d.append(el('div','Página '+seg.pagina+(seg.tipo==='nota'?' · Nota editorial':seg.tipo==='encabezado'?' · Encabezado':seg.tipo==='cierre'?' · Cierre':''),'badge'),seg.tipo==='texto'?legalText('p',seg.texto,'fulltext'):el('p',seg.texto,seg.tipo==='imagen'?'warning':'fulltext legal-note'))}card.append(d);const links=el('div',undefined,'source inline');links.append(link('Fuente BCN ↗',a.normKey==='CodigoTrabajo'&&a.id==='10'&&!a.transitorio?'https://www.bcn.cl/leychile/navegar?idNorma=207436&idParte=8511834':meta.url_consulta));if(!$('library-data').textContent.trim())links.append(link('PDF · página '+ext.page+' ↗',meta.archivo_original+'#page='+ext.page));card.append(links,el('small','Fuente: Ley Chile – Biblioteca del Congreso Nacional · versión del documento '+meta.version_documento+' · PDF '+meta.fecha_generacion_pdf));list.append(card)}shown+=4;more.hidden=shown>=last.length}const more=el('button','Ver más artículos');more.id='more';more.onclick=add;r.append(more);add();r.focus();r.scrollIntoView({block:'start',behavior:'smooth'})}
-async function init(){try{const raw=$('library-data').textContent.trim();const keys=['DS594','Ley16744','DS44','CodigoTrabajo'];const payloads=raw?JSON.parse(raw):await Promise.all(keys.map(k=>fetch('./'+k+'.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(k+' HTTP '+r.status);return r.json()})));library=[];for(const [i,payload] of payloads.entries()){const k=keys[i];if(!Array.isArray(payload.articulos)||!payload.articulos.length)throw Error('Biblioteca vacía: '+k);metas[k]=payload.metadata;for(const a of payload.articulos)library.push({...a,normKey:k});const block=el('div',undefined,'resultcard');block.append(el('h3',payload.metadata.norma),el('p',payload.metadata.titulo),el('p','Versión indicada: '+payload.metadata.version_documento+' · PDF generado '+payload.metadata.fecha_generacion_pdf+' · '+payload.articulos.length+' registros'+(payload.metadata.fin_vigencia_documento?' · fin de vigencia de versión: '+payload.metadata.fin_vigencia_documento:''),'muted'));const links=el('div',undefined,'inline');links.append(link('BCN ↗',payload.metadata.url_consulta));if(!raw)links.append(link('PDF de referencia ↗',payload.metadata.archivo_original));block.append(links);$('catalog').append(block)}indexed=library.map(a=>({a,set:new Set(words(a.segmentos.filter(s=>s.tipo==='texto').map(s=>s.texto.split(/\n\s*(?:PARRAFO|T\s*I\s*T\s*U\s*L\s*O|NOTA)\b/i)[0]).join(' ')).map(stem))}));df.clear();for(const {set} of indexed)for(const t of set)df.set(t,(df.get(t)||0)+1);$('status').textContent=`Biblioteca local: 4 normas · ${library.length} registros. Sin API ni IA. Verifica vigencia en BCN.`;$('submit').disabled=false;}catch(e){$('status').textContent='No se pudo cargar la biblioteca: '+e.message+'. Comprueba que los 4 JSON están en la misma carpeta que biblioteca.html y abre la página desde GitHub Pages.'}}
+function render(raw){const r=$('results');r.replaceChildren();r.hidden=false;r.append(el('h2','Resultado de consulta'),el('p',raw,'muted'));const s=search(raw);last=s.items;if(!last.length){r.append(el('p','No encontré coincidencias suficientemente relevantes. Describe la situación con más detalle (qué ocurre y en qué condiciones) o consulta el texto oficial. La biblioteca contiene DS 594, Ley 16.744, DS 44 y Código del Trabajo; esto no significa que no exista una disposición aplicable.','answer-text'));r.append(link('Buscar en Ley Chile ↗','https://www.bcn.cl/leychile/'));r.focus();return}r.append(el('div',s.focus&&last.length===1?'Artículo pertinente · extracto de la norma':'Artículos candidatos · no es una interpretación jurídica','eyebrow'));if(s.matching.length){r.append(el('p','Materias identificadas: '+s.matching.map(t=>t[0]).join(' · '),'muted'));for(const t of s.matching)r.append(el('p','Para precisar: '+t[3],'notice'))}r.append(el('p',s.focus&&last.length===1?'Se muestra la disposición específica del texto legal.':`${last.length} coincidencias priorizadas. El fragmento destacado se recupera directamente del documento.`,'muted'));const list=el('div');r.append(list);let shown=0;function add(){for(const a of last.slice(shown,shown+4)){const card=el('article',undefined,'resultcard');card.append(el('h3',metas[a.normKey].norma+' · Artículo '+a.articulo+(a.transitorio?' transitorio':'')));const meta=metas[a.normKey];const ext=excerpt(a,s.query,s.focus);if(a.normKey==='CodigoTrabajo'&&['22','22 bis'].includes(a.id))card.append(el('p','Atención: la Nota del artículo indica reducción gradual de la Ley 21.561. Desde 26/04/2026 y hasta 25/04/2028, el límite ordinario general es 42 horas semanales; las 40 horas rigen desde 26/04/2028, sin perjuicio de regímenes especiales. Ver nota editorial en el texto y verificar vigencia.','warning'));if(meta.fin_vigencia_documento)card.append(el('p','Fin de vigencia de esta versión según PDF: '+meta.fin_vigencia_documento+'. Verificar versión aplicable en BCN.','badge'));card.append(el('div','Extracto de texto'+(ext.numbers?.length?' · '+(ext.numbers.length===1?'Numeral ':'Numerales ')+ext.numbers.join(', '):'')+' · pág. '+(ext.pageLabel||ext.page),'badge'),legalText('p',ext.text,'answer-text excerpt'));if(a.paginas_con_imagen.length)card.append(el('p','Este artículo contiene tablas o fórmulas gráficas no indexadas. Abre el PDF original, páginas '+a.paginas_con_imagen.join(', ')+'.','warning'));const d=el('details');d.append(el('summary','Ver texto extraído y páginas'));for(const seg of a.segmentos){d.append(el('div','Página '+seg.pagina+(seg.tipo==='nota'?' · Nota editorial':seg.tipo==='encabezado'?' · Encabezado':seg.tipo==='cierre'?' · Cierre':''),'badge'),seg.tipo==='texto'?legalText('p',seg.texto,'fulltext'):el('p',seg.texto,seg.tipo==='imagen'?'warning':'fulltext legal-note'))}card.append(d);const links=el('div',undefined,'source inline');links.append(link('Fuente BCN ↗',a.normKey==='CodigoTrabajo'&&a.id==='10'&&!a.transitorio?'https://www.bcn.cl/leychile/navegar?idNorma=207436&idParte=8511834':meta.url_consulta));if(!$('library-data').textContent.trim())links.append(link('PDF · página '+ext.page+' ↗',meta.archivo_original+'#page='+ext.page));card.append(links,el('small','Fuente: Ley Chile – Biblioteca del Congreso Nacional · versión del documento '+meta.version_documento+' · PDF '+meta.fecha_generacion_pdf));list.append(card)}shown+=4;more.hidden=shown>=last.length}const more=el('button','Ver más artículos');more.id='more';more.onclick=add;r.append(more);add();r.focus();r.scrollIntoView({block:'start',behavior:'smooth'})}
+async function init(){try{const raw=$('library-data').textContent.trim();const keys=['DS594','Ley16744','DS44','CodigoTrabajo'];const payloads=raw?JSON.parse(raw):await Promise.all(keys.map(k=>fetch('./'+k+'.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(k+' HTTP '+r.status);return r.json()})));library=[];for(const [i,payload] of payloads.entries()){const k=keys[i];if(!Array.isArray(payload.articulos)||!payload.articulos.length)throw Error('Biblioteca vacía: '+k);metas[k]=payload.metadata;for(const [aiOrdinal,a] of payload.articulos.entries())library.push({...a,normKey:k,aiOrdinal});const block=el('div',undefined,'resultcard');block.append(el('h3',payload.metadata.norma),el('p',payload.metadata.titulo),el('p','Versión indicada: '+payload.metadata.version_documento+' · PDF generado '+payload.metadata.fecha_generacion_pdf+' · '+payload.articulos.length+' registros'+(payload.metadata.fin_vigencia_documento?' · fin de vigencia de versión: '+payload.metadata.fin_vigencia_documento:''),'muted'));const links=el('div',undefined,'inline');links.append(link('BCN ↗',payload.metadata.url_consulta));if(!raw)links.append(link('PDF de referencia ↗',payload.metadata.archivo_original));block.append(links);$('catalog').append(block)}indexed=library.map(a=>({a,set:new Set(words(a.segmentos.filter(s=>s.tipo==='texto').map(s=>s.texto.split(/\n\s*(?:PARRAFO|T\s*I\s*T\s*U\s*L\s*O|NOTA)\b/i)[0]).join(' ')).map(stem))}));df.clear();for(const {set} of indexed)for(const t of set)df.set(t,(df.get(t)||0)+1);$('status').textContent=`Biblioteca local: 4 normas · ${library.length} registros. Fuente local BCN. Verifica la vigencia en el texto oficial.`;$('submit').disabled=false;setupAI();}catch(e){$('status').textContent='No se pudo cargar la biblioteca: '+e.message+'. Comprueba que los 4 JSON están en la misma carpeta que biblioteca.html y abre la página desde GitHub Pages.'}}
+// La misma función se usa en el navegador y al compilar el catálogo de huellas.
+function sourceChunks(a){
+ const chunks=[];
+ for(let si=0;si<a.segmentos.length;si++){
+  const seg=a.segmentos[si];if(seg.tipo!=='texto'||typeof seg.texto!=='string')continue;
+  const raw=seg.texto.replace(/\r\n?/g,'\n').trim(); if(!raw)continue;
+  let start=0,ci=0;
+  while(start<raw.length){
+   let end=Math.min(start+1500,raw.length);
+   if(end<raw.length){const br=Math.max(raw.lastIndexOf('\n',end),raw.lastIndexOf(' ',end));if(br>start+1000)end=br;}
+   const text=raw.slice(start,end).trim();
+   if(text)chunks.push({id:a.normKey+':'+a.aiOrdinal+':'+si+':'+ci,text,page:seg.pagina,columns:/\S[ \t]{3,}\S|^ {9,}\S/m.test(text)});
+   ci++;if(end>=raw.length)break;
+   let next=Math.max(start+1,end-160);const br=raw.indexOf(' ',next);if(br>=next&&br<end)next=br+1;start=next;
+  }
+ }
+ return chunks;
+}
+
+const AI_VERSION='normacl-0.6-20261219';
+function configuredEndpoint(){
+ try{const u=new URL(window.NORMACL_AI_ENDPOINT||'');if(u.protocol==='https:'&&u.hostname.endsWith('.workers.dev')&&u.pathname==='/'&&!u.username&&!u.password&&!u.search&&!u.hash)return u.origin}catch{}return '';
+}
+const aiEndpoint=configuredEndpoint();
+let aiAbort=null,aiSerial=0,aiChunkIndex=null;
+function sensitiveQuery(s){return /\b\d{1,2}\.?\d{3}\.?\d{3}-[\dkK]\b|[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?:\+?56[\s-]*)?(?:9[\s-]*)\d{4}[\s-]*\d{4}\b/i.test(s)}
+function clearAI(){aiSerial++;if(aiAbort){aiAbort.abort();aiAbort=null}$('ai-response').hidden=true;$('ai-response').replaceChildren();$('ask-ai').disabled=!aiEndpoint||!library.length}
+function scopeKeys(clean){
+ const s=$('scope').value;
+ const explicit=[[/\b(?:ds|decreto(?: supremo)?)\s*594\b/,'DS594'],[/\b(?:ds|decreto(?: supremo)?)\s*44\b/,'DS44'],[/\b(?:ley\s*)?16\.?744\b/,'Ley16744'],[/\b(?:codigo del trabajo|codigo de trabajo|dfl\s*1)\b/,'CodigoTrabajo']].filter(x=>x[0].test(clean)).map(x=>x[1]);
+ return new Set(['DS594','Ley16744','DS44','CodigoTrabajo'].filter(k=>(!s||s===k)&&(!explicit.length||explicit.includes(k))));
+}
+function buildAIIndex(){
+ if(aiChunkIndex)return aiChunkIndex;
+ aiChunkIndex=[];
+ for(const a of library)for(const c of sourceChunks(a)){
+  const set=new Set(words(c.text).map(stem));
+  aiChunkIndex.push({...c,a,set});
+ }
+ return aiChunkIndex;
+}
+function selectAIChunks(raw,local){
+ const clean=norm(raw).split(' ').map(canonical).join(' ');
+ if(local.outside||/\b(videojuego|minecraft|herencia)\b/.test(clean))return [];
+ const allowed=scopeKeys(clean);
+ const legalTerms=new Set([...(local.query||[]),...words(clean).map(stem)]);
+ const expansion=[
+  [/\b(?:sueldo|salario|paga|remuneracion|remuneraciones|cuanto gano|me van a pagar)\b/,'remuneracion monto pago'],[/\b(?:bototos|antiparras|casco|epp)\b/,'proteccion personal riesgo elementos'],[/\b(?:bano|banos|wc|excusado|excusados|ducha|duchas)\b/,'servicios higienicos artefactos excusados lavatorios'],[/\b(?:bulla|ruido)\b/,'ruido exposicion decibeles'],[/\b(?:almorzar|comer|casino|colacion)\b/,'comedor alimentos consumir'],[/\b(?:echaron|despido|despidieron)\b/,'terminacion contrato indemnizacion'],[/\b(?:calor|soleado)\b/,'temperatura calor termica exposicion'],[/\b(?:accidente|accidente de trayecto|me cai|me lesione)\b/,'accidente trayecto lesion trabajo'],[/\b(?:horario|horarios|turno|turnos|jornada)\b/,'jornada duracion distribucion'],[/\b(?:funciones|cargo|labores|puesto)\b/,'funciones servicios labores naturaleza'],[/\b(?:raton|guaren|cucaracha|plaga)\b/,'roedores insectos plagas'],[/\b(?:mutual|achs|ist|isl)\b/,'organismo administrador seguro']
+ ];
+ for(const [pat,exp] of expansion)if(pat.test(clean))for(const t of words(exp).map(stem))legalTerms.add(t);
+ if(local.focus){const terms={1:'lugar fecha contrato',2:'individualizacion nacionalidad domicilio correo ingreso',3:'naturaleza servicios funciones lugar ciudad',4:'monto forma periodo pago remuneracion',5:'duracion distribucion jornada turnos',6:'plazo contrato',7:'pactos'};for(const n of local.focus.numbers)for(const t of words(terms[n]||'').map(stem))legalTerms.add(t)}
+ const direct=/\b(?:articulo|art\.?)[ ]*\d+/.test(clean);
+ if(direct&&!local.items.length)return [];
+ const strict=direct||Boolean(local.focus);
+ let priority=local.items.slice();
+ // Una disputa sobre el pago no se debe confundir con la mera existencia del contrato.
+ if(!strict&&allowed.has('CodigoTrabajo')&&/\b(?:no me pagan|no nos pagan|me pagan menos|me pagaron menos|me pagan tarde|me deben|no me pago|me descuentan|me descontaron|me rebajaron)\b/.test(clean)){
+  for(const t of words('remuneracion acordada pago sueldo descuentos liquidacion').map(stem))legalTerms.add(t);
+  const articles=/\b(?:descuent|descuento|descuentan|descontaron|rebajaron)\b/.test(clean)?['58','54','55','10']:['55','54','10','41','42','58'];
+  const targeted=articles.map(id=>library.find(a=>a.normKey==='CodigoTrabajo'&&a.id===id&&!a.transitorio&&!a.derogado)).filter(Boolean);
+  priority=[...new Set([...targeted,...priority])];
+ }
+ const localRanks=new Map(priority.map((a,i)=>[a,i]));
+ const terms=[...legalTerms].filter(t=>t.length>=3&&!generic.has(t));
+ if(!terms.length&&!local.items.length)return [];
+ const weights=new Map(terms.map(t=>[t,Math.min(5,Math.log(1+library.length/(1+(df.get(t)||0))))]));
+ const ranked=buildAIIndex().filter(c=>allowed.has(c.a.normKey)&&(!strict||localRanks.has(c.a))&&(!c.a.derogado||direct)&&(!c.a.transitorio||direct)).map(c=>{
+   const rank=localRanks.get(c.a),hits=terms.filter(t=>c.set.has(t));
+   const score=hits.reduce((s,t)=>s+(weights.get(t)||0),0)+(rank===undefined?0:Math.max(1,22-rank*2))+(c.columns&&rank!==undefined?0.3:0);
+   return {c,rank,hits:hits.length,score};
+ }).filter(x=>x.rank!==undefined||x.hits>=2).sort((a,b)=>b.score-a.score);
+ const chosen=[],counts=new Map(),ids=new Set();
+ function pick(c,max=2){if(!c||ids.has(c.id)||chosen.length>=6)return;const n=counts.get(c.a)||0;if(n>=max)return;counts.set(c.a,n+1);ids.add(c.id);chosen.push(c)}
+ // El pasaje mejor puntuado de los artículos prioritarios precede a otros resultados.
+ if(strict&&local.items.length===1){
+  const a=local.items[0],rs=ranked.filter(x=>x.c.a===a);
+  // En artículos que cruzan páginas, incluir su cabecera y los pasajes mejor puntuados.
+  pick(rs[0]?.c,6);pick(buildAIIndex().find(c=>c.a===a),6);
+  for(const x of rs)pick(x.c,6);
+ }else{
+  for(const a of priority.slice(0,3))pick(ranked.find(x=>x.c.a===a)?.c);
+  for(const x of ranked)pick(x.c);
+ }
+ return chosen.map(c=>({id:c.id,text:c.text,normKey:c.a.normKey,article:c.a.articulo+(c.a.transitorio?' transitorio':'' )+(c.a.derogado?' (derogado)':''),page:c.page}));
+}
+function aiSection(title,body){
+ const area=$('ai-response');area.hidden=false;area.replaceChildren(el('h2',title));if(body)area.append(el('p',body,'muted'));return area;
+}
+function displayAI(data,chunks){
+ const area=aiSection('Explicación asistida por IA','Basada en extractos de la biblioteca local. No sustituye la revisión del texto oficial.');
+ if(data?.status!=='ok'||!Array.isArray(data.claims)||!data.claims.length||data.claims.length>3){
+  area.append(el('p','No se pudo fundamentar una respuesta con los extractos disponibles. Revisa los resultados de búsqueda o reformula tu pregunta.','notice'));return;
+ }
+ const valid=new Map(chunks.map(c=>[c.id,c]));
+ const trim=s=>s.replace(/\s+/g,' ').trim();
+ for(const claim of data.claims){
+  const src=valid.get(claim.ref);
+  if(!src||claim.normKey!==src.normKey||String(claim.article)!==String(src.article)||claim.page!==src.page||typeof claim.text!=='string'||!claim.text.trim()||claim.text.length>650||typeof claim.quote!=='string'||trim(claim.quote).length<25||!trim(src.text).includes(trim(claim.quote))){
+   aiSection('Respuesta de IA no verificable','El buscador normativo permanece disponible. No se mostraron afirmaciones con citas no verificadas.');return;
+  }
+ }
+ for(const [i,claim] of data.claims.entries()){
+  const block=el('article',undefined,'ai-claim');
+  block.append(el('p',claim.text,'answer-text ai-answer'));
+  const d=el('details',undefined,'ai-evidence');d.open=true;
+  d.append(el('summary','Fundamento '+(i+1)+' · '+metas[claim.normKey].norma+' · Artículo '+claim.article+' · pág. '+claim.page));
+  d.append(legalText('p',claim.quote,'fulltext ai-quote'));
+  const links=el('div',undefined,'inline');
+  const m=metas[claim.normKey],url=claim.normKey==='CodigoTrabajo'&&claim.article==='10'?'https://www.bcn.cl/leychile/navegar?idNorma=207436&idParte=8511834':m.url_consulta;
+  links.append(link('Fuente BCN ↗',url));
+  if(!$('library-data').textContent.trim())links.append(link('PDF · pág. '+claim.page+' ↗',m.archivo_original+'#page='+claim.page));
+  d.append(links,el('small','Versión de la biblioteca: '+m.version_documento+(m.fin_vigencia_documento?' a '+m.fin_vigencia_documento:'')));
+  block.append(d);area.append(block);
+ }
+ if(typeof data.clarification==='string'&&data.clarification.trim())area.append(el('p','Para precisar: '+data.clarification.slice(0,300),'notice'));
+ area.append(el('p','Los extractos citados se verificaron por coincidencia de texto; la explicación de la IA puede contener errores. La vigencia no se comprueba en tiempo real.','muted ai-disclaimer'));
+}
+async function askAI(){
+ const raw=$('q').value.trim();
+ if(!raw||!library.length||!aiEndpoint){$('q').focus();return}
+ if(sensitiveQuery(raw)){aiSection('Protege tus datos','Elimina RUT, correos y números de teléfono antes de enviar la consulta a la IA. Puedes usar el buscador local.');return}
+ const secret=$('ai-code').value.trim();
+ if(secret.length<16){$('ai-access').hidden=false;$('ai-code').focus();return}
+ executeQuery(raw);const local=search(raw);
+ const chunks=selectAIChunks(raw,local);
+ if(!chunks.length){aiSection('No hay evidencia suficiente','No encontramos extractos pertinentes para enviar a la IA. Precisa la consulta y revisa la biblioteca.');return}
+ const serial=++aiSerial;
+ const controller=new AbortController();aiAbort=controller;
+ const timer=setTimeout(()=>controller.abort(),38000);
+ $('ask-ai').disabled=true;
+ const area=aiSection('Consultando asistente normativo…','La búsqueda local ya está disponible debajo. La IA está revisando los extractos.');
+ area.scrollIntoView({block:'start',behavior:'smooth'});
+ try{
+  const res=await fetch(aiEndpoint+'/consulta',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+secret},body:JSON.stringify({version:AI_VERSION,query:raw,chunks:chunks.map(({id,text})=>({id,text}))}),signal:controller.signal});
+  if(serial!==aiSerial)return;
+  if(res.status===401){$('ai-access').hidden=false;aiSection('Código beta incorrecto','Confirma tu código de acceso. La búsqueda normativa sigue disponible.');return}
+  if(res.status===429){aiSection('Límite temporal de IA','Prueba más tarde. Puedes seguir utilizando el buscador sin IA.');return}
+  if(!res.ok)throw Error('service');
+  const data=await res.json();
+  if(serial!==aiSerial)return;
+  displayAI(data,chunks);
+ }catch(e){
+  if(serial===aiSerial)aiSection('IA no disponible','La consulta asistida no se completó. No se generó una respuesta artificial; usa los resultados del buscador.');
+ }finally{clearTimeout(timer);if(serial===aiSerial){aiAbort=null;$('ask-ai').disabled=false}}
+}
+function setupAI(){
+ $('ai-info').textContent=aiEndpoint?'Beta privada: al consultar con IA se envía la pregunta y los extractos pertinentes a Cloudflare. No ingreses datos personales.':'IA preparada · pendiente de activar Cloudflare. El buscador funciona normalmente.';
+ $('ask-ai').disabled=!aiEndpoint||!library.length;
+ $('ask-ai').onclick=askAI;
+ $('ai-forget').onclick=()=>{$('ai-code').value='';$('ai-access').hidden=true;clearAI()};
+}
+
 const qs=['Somos 25 trabajadores y tenemos un puro baño','Mi jefe no me pasa bototos','En la pega no tenemos agua pa tomar','Cuantos extintores necesito','En la pega hace mucho calor','Tenemos que almorzar en el puesto','Hay mucha bulla en la pega','Apareció un ratón en la pega','En la pega almorzamos en el suelo','Me accidenté camino a la pega','¿Cuándo debemos tener comité paritario?','¿Es obligatoria una matriz de riesgos?','¿Quién debe investigar los accidentes?','Mi contrato dice rotisería, ¿puedo trabajar en la caja?','¿Cuántas horas semanales debo trabajar?','Me echaron de la pega'];const historyKey='normacl-library-recent-v1',validScopes=new Set(['','DS594','Ley16744','DS44','CodigoTrabajo']);
 let recent=[];
 try{
@@ -208,12 +374,14 @@ function showQuickLinks(){
  group('Sugerencias de búsqueda',suggestions,false);
 }
 function executeQuery(raw){
+ clearAI();
  const query=raw.trim();if(!query)return;
  const scope=$('scope').value;
  recent=[{query,scope},...recent.filter(x=>!(norm(x.query)===norm(query)&&x.scope===scope))].slice(0,3);
  saveRecent();showQuickLinks();render(query);
 }
 showQuickLinks();
+setupAI();
 $('form').onsubmit=e=>{e.preventDefault();if(library.length)executeQuery($('q').value)};
-$('clear').onclick=()=>{$('q').value='';$('results').hidden=true;$('q').focus()};try{if(localStorage.getItem('normacl-theme')==='dark')document.body.classList.add('dark')}catch(e){}$('theme').onclick=()=>{document.body.classList.toggle('dark');try{localStorage.setItem('normacl-theme',document.body.classList.contains('dark')?'dark':'light')}catch(e){}};const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;if(Speech){$('voice').hidden=false;$('voice').onclick=()=>{if(!confirm('El dictado puede enviar audio al proveedor del navegador. No compartas datos personales. ¿Continuar?'))return;try{const rec=new Speech();rec.lang='es-CL';rec.onresult=e=>{$('q').value=e.results[0][0].transcript.slice(0,500)};rec.onerror=()=>alert('No se pudo utilizar el dictado.');rec.start()}catch(e){alert('Dictado no disponible.')}}}init();
+$('clear').onclick=()=>{clearAI();$('q').value='';$('results').hidden=true;$('q').focus()};try{if(localStorage.getItem('normacl-theme')==='dark')document.body.classList.add('dark')}catch(e){}$('theme').onclick=()=>{document.body.classList.toggle('dark');try{localStorage.setItem('normacl-theme',document.body.classList.contains('dark')?'dark':'light')}catch(e){}};const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;if(Speech){$('voice').hidden=false;$('voice').onclick=()=>{if(!confirm('El dictado puede enviar audio al proveedor del navegador. No compartas datos personales. ¿Continuar?'))return;try{const rec=new Speech();rec.lang='es-CL';rec.onresult=e=>{$('q').value=e.results[0][0].transcript.slice(0,500)};rec.onerror=()=>alert('No se pudo utilizar el dictado.');rec.start()}catch(e){alert('Dictado no disponible.')}}}init();
 </script></body></html>
