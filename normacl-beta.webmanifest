@@ -1,0 +1,16 @@
+{
+  "id": "./biblioteca.html",
+  "name": "NormaCL · Biblioteca normativa",
+  "short_name": "NormaCL",
+  "lang": "es-CL",
+  "description": "Consulta la normativa chilena de trabajo y prevención de riesgos",
+  "start_url": "./biblioteca.html",
+  "scope": "./biblioteca.html",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#334155",
+  "icons": [
+    {"src": "./normacl-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose":"any"},
+    {"src": "./normacl-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose":"any"}
+  ]
+}
