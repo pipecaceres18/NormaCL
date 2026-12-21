@@ -1,0 +1,1451 @@
+{
+  "version": "1.0",
+  "descripcion": "Vocabulario chileno de trabajo y prevención: equivalencias originales, no definiciones jurídicas. Se comparan frases completas y contexto; no se sustituyen las consultas originales.",
+  "referencias_linguisticas": [
+    "https://www.asale.org/damer/luca",
+    "https://www.asale.org/damer/bototo"
+  ],
+  "grupos": [
+    {
+      "tema": "Servicios higiénicos",
+      "variantes": [
+        "waters",
+        "water",
+        "baño químico",
+        "batería de baños",
+        "taza del baño",
+        "taza del water",
+        "inodoro",
+        "inodoros",
+        "servicios sanitarios",
+        "baño de la pega",
+        "baños de la pega",
+        "no hay baños",
+        "baños insuficientes",
+        "un puro baño",
+        "solo un baño",
+        "un baño para todos",
+        "no tenemos donde ir al baño",
+        "lavamanos",
+        "lavamanos rotos",
+        "urinario",
+        "pichera",
+        "letrina",
+        "baño portátil",
+        "baños portátiles",
+        "w c",
+        "wc químico"
+      ],
+      "terminos": [
+        "baños",
+        "servicios higiénicos",
+        "excusados",
+        "lavatorios"
+      ],
+      "prioridad": 18,
+      "excluir": [
+        "agua del water para beber",
+        "water polo",
+        "piscina"
+      ]
+    },
+    {
+      "tema": "Servicios higiénicos",
+      "variantes": [
+        "baños pa tantos",
+        "baños para la gente",
+        "baño pa toda la gente",
+        "no me dejan ir al baño",
+        "no nos dejan ir al baño"
+      ],
+      "terminos": [
+        "servicios higiénicos",
+        "baños"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Equipos de protección personal",
+      "variantes": [
+        "bototos",
+        "bototo",
+        "botos de seguridad",
+        "botines de seguridad",
+        "botas de seguridad",
+        "zapato punta de fierro",
+        "zapatos punta de acero",
+        "zapatos con punta",
+        "antiparras",
+        "antiparra",
+        "lentes de seguridad",
+        "gafas de seguridad",
+        "mascarilla de seguridad",
+        "máscara de protección",
+        "careta de soldar",
+        "protector auditivo",
+        "protectores auditivos",
+        "tapones para los oídos",
+        "orejeras",
+        "protección para los oídos",
+        "arnés de seguridad",
+        "casquito",
+        "casco de seguridad",
+        "guantes de seguridad",
+        "eslinga de seguridad",
+        "respirador de seguridad",
+        "implementos de proteccion",
+        "elementos de seguridad",
+        "e p p",
+        "no me pasan los bototos",
+        "tengo que comprar mis bototos",
+        "me cobran el casco",
+        "no me dan los guantes"
+      ],
+      "terminos": [
+        "elementos de protección personal",
+        "epp"
+      ],
+      "prioridad": 18,
+      "excluir": [
+        "lentes de sol de moda",
+        "bototos de moda"
+      ]
+    },
+    {
+      "tema": "Agua potable",
+      "variantes": [
+        "agua pa tomar",
+        "agua pal trabajo",
+        "agua para la sed",
+        "no nos dan agua",
+        "no me dan agua",
+        "no tenemos agua para beber",
+        "no tenemos agua para tomar",
+        "sin agua pa beber",
+        "bidón de agua",
+        "bidones de agua",
+        "dispensador de agua",
+        "bebedero de agua",
+        "no hay agua en la pega",
+        "agua de la llave no potable",
+        "agua no potable",
+        "agua contaminada",
+        "agua con mal olor"
+      ],
+      "terminos": [
+        "agua potable",
+        "consumo humano"
+      ],
+      "prioridad": 18,
+      "excluir": [
+        "riego del jardín",
+        "piscina"
+      ]
+    },
+    {
+      "tema": "Extintores e incendios",
+      "variantes": [
+        "matafuegos",
+        "matafuego",
+        "extintor vencido",
+        "extintores vencidos",
+        "extintor descargado",
+        "extintores descargados",
+        "extintor sin mantención",
+        "fuego en la pega",
+        "no tenemos extintores",
+        "cada cuantos metros un extintor",
+        "extintor de polvo químico",
+        "red húmeda",
+        "red seca",
+        "amago de incendio"
+      ],
+      "terminos": [
+        "extintores",
+        "incendio"
+      ],
+      "prioridad": 18,
+      "excluir": [
+        "fuego artificial"
+      ]
+    },
+    {
+      "tema": "Altas temperaturas",
+      "variantes": [
+        "calor insoportable",
+        "calorón",
+        "nos cocinamos",
+        "me estoy asando",
+        "nos estamos asando",
+        "mucho calor en la pega",
+        "turno con calor",
+        "trabajo con calor",
+        "golpe de calor",
+        "calor extremo",
+        "ola de calor en el trabajo",
+        "temperatura alta en la pega",
+        "no hay sombra y hace calor"
+      ],
+      "terminos": [
+        "exposición a calor",
+        "estrés térmico"
+      ],
+      "prioridad": 18,
+      "excluir": [
+        "calor de cocina de casa"
+      ]
+    },
+    {
+      "tema": "Radiación solar",
+      "variantes": [
+        "trabajo a pleno sol",
+        "trabajo al sol",
+        "nos quemamos con el sol",
+        "me quemo al sol",
+        "no me dan bloqueador",
+        "crema solar",
+        "protector solar",
+        "expuesto al sol",
+        "radiación ultravioleta",
+        "uv solar",
+        "gorros con cubrenuca",
+        "rayos del sol"
+      ],
+      "terminos": [
+        "radiación uv",
+        "exposición solar"
+      ],
+      "prioridad": 18,
+      "excluir": [
+        "bloqueador de anuncios"
+      ]
+    },
+    {
+      "tema": "Comedores",
+      "variantes": [
+        "no tenemos donde almorzar",
+        "no tenemos donde comer",
+        "comemos parados",
+        "comemos en el suelo",
+        "comemos en el puesto",
+        "almorzamos en el taller",
+        "almorzamos al lado de las máquinas",
+        "comedor de la pega",
+        "lugar para la colación",
+        "casino de la empresa",
+        "casino del trabajo",
+        "comedor sucio",
+        "no hay mesa para almorzar",
+        "no hay donde calentar la comida"
+      ],
+      "terminos": [
+        "comedor",
+        "consumir alimentos"
+      ],
+      "prioridad": 18,
+      "excluir": [
+        "casino online",
+        "casino de apuestas",
+        "casino de juegos"
+      ]
+    },
+    {
+      "tema": "Descanso y colación",
+      "variantes": [
+        "hora de almuerzo",
+        "media hora pa almorzar",
+        "no me dan tiempo para almorzar",
+        "no me dejan hacer la colación",
+        "no me dan colación",
+        "no nos dan tiempo para comer",
+        "trabajo durante el almuerzo",
+        "me hacen trabajar en la colación",
+        "me descuentan la colación",
+        "hora de descanso para comer",
+        "pausa para almorzar",
+        "no me deja tomar colación",
+        "no me dejan tomar colación",
+        "no nos dejan tomar colación",
+        "no me deja almorzar",
+        "no me deja comer",
+        "no me deja salir a colación",
+        "no me dejan salir a colación"
+      ],
+      "terminos": [
+        "descanso",
+        "colación"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Ventilación",
+      "variantes": [
+        "no corre aire",
+        "aire viciado",
+        "no hay ventilación",
+        "no hay aire fresco",
+        "trabajamos encerrados",
+        "no entra aire",
+        "humo en el taller",
+        "huele a químico",
+        "vapor en la pega",
+        "extractor malo",
+        "extractor de aire"
+      ],
+      "terminos": [
+        "ventilación",
+        "aire fresco"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Ruido",
+      "variantes": [
+        "muchísima bulla",
+        "ruido ensordecedor",
+        "no se escucha nada",
+        "sordera por ruido",
+        "maquinas muy ruidosas",
+        "ruido excesivo",
+        "ruido de maquinaria",
+        "ambiente ruidoso",
+        "pitido en los oídos por la pega",
+        "zumbido por ruido",
+        "decibeles",
+        "exceso de bulla"
+      ],
+      "terminos": [
+        "ruido",
+        "exposición",
+        "decibeles"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Iluminación",
+      "variantes": [
+        "no se ve nada en la pega",
+        "trabajamos a oscuras",
+        "poca luz",
+        "luz muy baja",
+        "no hay luz suficiente",
+        "no hay iluminación",
+        "trabajamos con linterna",
+        "falta de iluminación",
+        "lámparas malas"
+      ],
+      "terminos": [
+        "iluminación",
+        "lux"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Guardarropías",
+      "variantes": [
+        "locker",
+        "lockers",
+        "casillero para la ropa",
+        "guardarropa",
+        "vestidores sucios",
+        "no tengo donde cambiarme",
+        "no tenemos donde cambiarnos",
+        "no tenemos casilleros",
+        "ropa de trabajo sucia"
+      ],
+      "terminos": [
+        "guardarropías",
+        "vestidor",
+        "casillero"
+      ],
+      "prioridad": 18,
+      "excluir": [
+        "locker de gimnasio",
+        "locker de encomiendas"
+      ]
+    },
+    {
+      "tema": "Evacuación",
+      "variantes": [
+        "salida cerrada con llave",
+        "salida de emergencia tapada",
+        "salida de emergencia bloqueada",
+        "salida de emergencia con candado",
+        "pasillos tapados",
+        "ruta de escape",
+        "vía de evacuación",
+        "puerta de emergencia",
+        "no podemos salir del recinto",
+        "encerrados con llave"
+      ],
+      "terminos": [
+        "evacuación",
+        "salidas de emergencia"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Exposición al frío",
+      "variantes": [
+        "cámara de congelados",
+        "cámara de refrigeración",
+        "cámara de frío",
+        "frío extremo",
+        "frío insoportable",
+        "nos congelamos",
+        "pega en frigorífico",
+        "trabajo a la intemperie con frío",
+        "trabajo en congelador"
+      ],
+      "terminos": [
+        "exposición al frío",
+        "temperatura"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Sílice",
+      "variantes": [
+        "polvo de cemento",
+        "polvo de piedra",
+        "polvo de cuarzo",
+        "polvo al cortar hormigón",
+        "polvo de perforación",
+        "silicosis",
+        "sílice cristalina"
+      ],
+      "terminos": [
+        "sílice",
+        "polvo"
+      ],
+      "prioridad": 18,
+      "requiere_alguno": [
+        "trabajo",
+        "pega",
+        "taller",
+        "faena",
+        "empresa",
+        "obras",
+        "sílice",
+        "silicosis"
+      ]
+    },
+    {
+      "tema": "Maquinaria",
+      "variantes": [
+        "maquinaria sin protecciones",
+        "máquina sin protección",
+        "máquina sin guarda",
+        "máquinas sin guardas",
+        "partes móviles expuestas",
+        "correas sin protección",
+        "correa transportadora",
+        "alarma de marcha atrás",
+        "grúa horquilla",
+        "transpaleta",
+        "montacargas"
+      ],
+      "terminos": [
+        "maquinaria",
+        "protecciones",
+        "seguridad"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Trastornos musculoesqueléticos",
+      "variantes": [
+        "movimientos repetidos",
+        "trabajo repetitivo",
+        "dolor por movimientos repetitivos",
+        "trabajar encorvado",
+        "postura incómoda",
+        "postura mantenida",
+        "movimientos de muñeca repetidos",
+        "ergonomía",
+        "sobrecarga muscular"
+      ],
+      "terminos": [
+        "trastornos musculoesqueléticos",
+        "posturas",
+        "repetitivo"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Límites químicos",
+      "variantes": [
+        "respirar solvente",
+        "olor a disolvente",
+        "inhalar químico",
+        "inhalación de gases",
+        "vapores tóxicos",
+        "gases tóxicos",
+        "sustancias químicas en el aire",
+        "polvo en suspensión",
+        "límite de exposición",
+        "concentración de contaminantes"
+      ],
+      "terminos": [
+        "agentes químicos",
+        "límites permisibles"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Plagas y vectores sanitarios",
+      "variantes": [
+        "guarén",
+        "guarenes",
+        "laucha",
+        "lauchas",
+        "baratas",
+        "barata",
+        "infestación de ratones",
+        "plaga de ratones",
+        "hay ratones en la pega",
+        "hay una laucha en la cocina",
+        "fecas de ratón",
+        "caca de ratón",
+        "cucarachas en el casino",
+        "bichos en el comedor",
+        "excremento de ratones"
+      ],
+      "terminos": [
+        "roedores",
+        "vectores",
+        "plagas"
+      ],
+      "prioridad": 18,
+      "requiere_alguno": [
+        "pega",
+        "trabajo",
+        "empresa",
+        "faena",
+        "taller",
+        "comedor",
+        "cocina",
+        "casino",
+        "plaga",
+        "ratones",
+        "ratón",
+        "roedores",
+        "guarén",
+        "guarenes",
+        "laucha",
+        "lauchas",
+        "cucarachas"
+      ],
+      "excluir": [
+        "mouse",
+        "computador",
+        "computadora",
+        "pc",
+        "usb",
+        "teclado",
+        "precio",
+        "oferta",
+        "barato",
+        "barata la entrada"
+      ]
+    },
+    {
+      "tema": "Orden y limpieza",
+      "variantes": [
+        "basura acumulada",
+        "mugre en el trabajo",
+        "taller cochino",
+        "la pega está asquerosa",
+        "baños cochinos",
+        "piso sucio",
+        "lugar lleno de basura",
+        "no hacen aseo",
+        "no limpian el lugar",
+        "mal estado de limpieza"
+      ],
+      "terminos": [
+        "orden y limpieza",
+        "aseo"
+      ],
+      "prioridad": 18,
+      "excluir": [
+        "limpieza de la casa"
+      ]
+    },
+    {
+      "tema": "Accidentes del trabajo y de trayecto",
+      "variantes": [
+        "me saqué la cresta",
+        "me saque la mugre",
+        "me fui de hocico",
+        "me fui de bruces",
+        "me pegué un porrazo",
+        "me di un porrazo",
+        "me caí de la micro",
+        "me caí de la bicicleta",
+        "me resbalé",
+        "me tropecé",
+        "me doblé el pie",
+        "me esguincé",
+        "me corté un dedo",
+        "me machuqué",
+        "me aplasté un dedo",
+        "me quebré",
+        "me fracturé",
+        "me quemé",
+        "me electrocuté",
+        "me atropellaron",
+        "me chocaron",
+        "me golpeé",
+        "choqué camino",
+        "accidente yendo a la pega",
+        "accidente volviendo de la pega"
+      ],
+      "terminos": [
+        "accidente",
+        "lesión",
+        "trayecto"
+      ],
+      "prioridad": 18,
+      "requiere_alguno": [
+        "pega",
+        "trabajo",
+        "faena",
+        "empresa",
+        "taller",
+        "turno",
+        "laboral",
+        "camino a la pega",
+        "trayecto"
+      ],
+      "excluir": [
+        "videojuego",
+        "minecraft",
+        "accidente en la casa en vacaciones"
+      ]
+    },
+    {
+      "tema": "Enfermedades profesionales",
+      "variantes": [
+        "me enfermé por la pega",
+        "me enfermé por el trabajo",
+        "me enfermé de tanto trabajar",
+        "enfermedad causada por el trabajo",
+        "enfermedad por exposición laboral",
+        "me dio tendinitis por la pega",
+        "me dio dermatitis por la pega",
+        "me afectó el ruido de la pega",
+        "problema de salud provocado por el trabajo",
+        "estrés laboral por el trabajo"
+      ],
+      "terminos": [
+        "enfermedad profesional",
+        "riesgo laboral"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Prestaciones del seguro",
+      "variantes": [
+        "me quieren cobrar en la mutual",
+        "me cobraron en la mutual",
+        "me atienden en la mutual",
+        "atención en la achs",
+        "medicamentos de la mutual",
+        "rehabilitación de la mutual",
+        "tratamiento por accidente laboral",
+        "me dieron el alta en la mutual"
+      ],
+      "terminos": [
+        "prestaciones médicas",
+        "organismo administrador"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Comités Paritarios",
+      "variantes": [
+        "comité de seguridad laboral",
+        "comité de higiene y seguridad",
+        "comité de higiene",
+        "comité paritario de higiene y seguridad",
+        "comité paritario",
+        "paritario",
+        "cphs",
+        "cp hs",
+        "cp hy s",
+        "cuánta gente para comité paritario",
+        "tenemos que formar el paritario",
+        "hay que armar el paritario"
+      ],
+      "terminos": [
+        "comité paritario",
+        "higiene y seguridad"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Composición del comité",
+      "variantes": [
+        "cuántos somos en el paritario",
+        "cuántos integrantes del paritario",
+        "miembros del paritario",
+        "cuántos van en el comité paritario",
+        "representantes de trabajadores en el comité",
+        "representantes de la empresa en el comité",
+        "quiénes forman el comité",
+        "quienes integran el cphs"
+      ],
+      "terminos": [
+        "composición del comité",
+        "representantes"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Delegado de seguridad y salud",
+      "variantes": [
+        "delegado de prevención",
+        "delegada de prevención",
+        "delegado de sst",
+        "delegado de seguridad laboral",
+        "quién representa a los trabajadores en prevención"
+      ],
+      "terminos": [
+        "delegado de seguridad y salud"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Matriz de peligros y riesgos",
+      "variantes": [
+        "matris de riesgos",
+        "matriz iper",
+        "matriz miper",
+        "m i p e r",
+        "i p e r",
+        "matriz de peligros",
+        "evaluar los peligros",
+        "identificar riesgos",
+        "identificar peligros",
+        "levantamiento de riesgos",
+        "listado de peligros",
+        "mapear los peligros"
+      ],
+      "terminos": [
+        "matriz de riesgos",
+        "identificación de peligros",
+        "evaluación de riesgos"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Programa de trabajo preventivo",
+      "variantes": [
+        "programa anual de prevención",
+        "plan anual de prevención",
+        "programa de seguridad",
+        "programa sst",
+        "plan de trabajo de prevención",
+        "programa de gestión preventiva"
+      ],
+      "terminos": [
+        "programa preventivo"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Información y capacitación",
+      "variantes": [
+        "no me explicaron los riesgos",
+        "no me informaron los peligros",
+        "no me dieron inducción",
+        "no nos dieron inducción",
+        "derecho a saber",
+        "obligación de informar",
+        "odi",
+        "irl",
+        "i r l",
+        "o d i",
+        "induccion de seguridad",
+        "charla de inducción",
+        "charla de riesgos",
+        "charla de cinco minutos",
+        "charla de 5 minutos",
+        "capacitacion de seguridad",
+        "no me capacitaron",
+        "no nos capacitaron"
+      ],
+      "terminos": [
+        "información de riesgos",
+        "capacitación"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Investigación y denuncia de accidentes",
+      "variantes": [
+        "diat",
+        "d i a t",
+        "diep",
+        "d i e p",
+        "declaración de accidente laboral",
+        "denuncia individual de accidente",
+        "denunciar a la mutual",
+        "no hicieron diat",
+        "no avisaron a la mutual",
+        "investigar un incidente",
+        "investigación del siniestro",
+        "investigación de la caída"
+      ],
+      "terminos": [
+        "denuncia de accidente",
+        "investigación"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Reglamento interno",
+      "variantes": [
+        "riohs",
+        "rihs",
+        "r i o h s",
+        "reglamento de orden higiene y seguridad",
+        "libro de reglamento interno",
+        "no tenemos reglamento interno",
+        "no me pasaron el reglamento",
+        "no me entregaron el reglamento",
+        "reglamento de la pega"
+      ],
+      "terminos": [
+        "reglamento interno",
+        "higiene y seguridad"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Departamento y experto en prevención",
+      "variantes": [
+        "experto prevencionista",
+        "prevencionista de riesgos",
+        "encargado de seguridad laboral",
+        "asesor en prevención",
+        "departamento de seguridad",
+        "departamento de prevención",
+        "horas del prevencionista",
+        "cuantas horas el prevencionista"
+      ],
+      "terminos": [
+        "departamento de prevención",
+        "experto"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Riesgo grave e inminente",
+      "variantes": [
+        "riesgo de que me muera",
+        "peligro grave en la pega",
+        "peligro inmediato en el trabajo",
+        "me obligan a trabajar en peligro",
+        "parar la faena por peligro",
+        "detener la faena por riesgo",
+        "no es seguro trabajar",
+        "peligro de muerte en el trabajo"
+      ],
+      "terminos": [
+        "riesgo grave e inminente"
+      ],
+      "prioridad": 18,
+      "requiere_alguno": [
+        "trabajo",
+        "pega",
+        "faena",
+        "laboral"
+      ]
+    },
+    {
+      "tema": "Organismos administradores y seguro",
+      "variantes": [
+        "la mutual",
+        "mutual de la empresa",
+        "asociación chilena de seguridad",
+        "instituto de seguridad laboral",
+        "instituto de seguridad del trabajo",
+        "achs",
+        "isl",
+        "ist",
+        "seguro de la mutual"
+      ],
+      "terminos": [
+        "organismo administrador",
+        "mutualidad"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Vigilancia de salud",
+      "variantes": [
+        "exámenes de vigilancia",
+        "exámenes ocupacionales",
+        "examen de audiometría",
+        "exámenes por ruido",
+        "vigilancia por sílice",
+        "examen preventivo laboral",
+        "control de exposición laboral"
+      ],
+      "terminos": [
+        "vigilancia de salud",
+        "exámenes ocupacionales"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Sistema de gestión",
+      "variantes": [
+        "sgsst",
+        "sg sst",
+        "sistema de gestión sst",
+        "gestión de seguridad y salud",
+        "sistema de gestión de prevención"
+      ],
+      "terminos": [
+        "sistema de gestión"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Subcontratación",
+      "variantes": [
+        "contratista de la empresa",
+        "empresa externa",
+        "subcontratista",
+        "empresa mandante",
+        "empresa principal",
+        "empresa contratante",
+        "trabajo para un contratista",
+        "trabajo subcontratado",
+        "tercerización laboral"
+      ],
+      "terminos": [
+        "subcontratación"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Subsidios e incapacidad",
+      "variantes": [
+        "me pagan por licencia laboral",
+        "subsidio de accidente del trabajo",
+        "sueldo durante licencia por accidente",
+        "compensación por incapacidad laboral",
+        "pensión por accidente laboral"
+      ],
+      "terminos": [
+        "subsidio",
+        "incapacidad"
+      ],
+      "prioridad": 18,
+      "requiere_alguno": [
+        "accidente",
+        "laboral",
+        "mutual",
+        "achs",
+        "ist",
+        "isl"
+      ]
+    },
+    {
+      "tema": "Reclamos y licencias rechazadas",
+      "variantes": [
+        "mutual rechazó mi accidente",
+        "me rechazaron el accidente",
+        "la mutual dice que no es laboral",
+        "reclamar el alta de la mutual",
+        "apelación a la mutual",
+        "mutual no reconoce el accidente"
+      ],
+      "terminos": [
+        "reclamo",
+        "apelación",
+        "mutual"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Funciones pactadas y modificación de labores",
+      "variantes": [
+        "me mandan a hacer otra pega",
+        "me hacen hacer otra pega",
+        "me cambian de pega dentro de la empresa",
+        "me cambian las tareas",
+        "me mandan a otro puesto",
+        "me mandan a otro local",
+        "me cambian de local",
+        "me cambiaron de local",
+        "me quieren cambiar el cargo",
+        "me movieron de puesto",
+        "me cambiaron las funciones",
+        "me mandan de cajero",
+        "me mandan a hacer aseo y no está en mi contrato",
+        "me cambian de sucursal"
+      ],
+      "terminos": [
+        "cambio de funciones",
+        "funciones pactadas",
+        "labores"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Contrato escrito",
+      "variantes": [
+        "trabajo a trato sin contrato",
+        "trabajo sin papeles",
+        "me tienen sin contrato",
+        "me tienen al negro",
+        "pega en negro",
+        "no he firmado contrato",
+        "no me han hecho firmar",
+        "no me entregaron copia del contrato",
+        "no me pasaron copia del contrato",
+        "no firmé contrato",
+        "contrato sin firmar",
+        "cuánto tiempo tienen para hacerme contrato"
+      ],
+      "terminos": [
+        "contrato de trabajo",
+        "contrato escrito"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Jornada ordinaria",
+      "variantes": [
+        "cuántas horas hago a la semana",
+        "cuantas horas hago por semana",
+        "cuánto dura el turno",
+        "me cambian el turno",
+        "me obligan a trabajar más horas",
+        "me hacen trabajar todo el día",
+        "horario partido",
+        "turno de noche",
+        "turno nocturno",
+        "jornada de 42 horas",
+        "jornada de 44 horas",
+        "turno de 12 horas",
+        "no tengo horario"
+      ],
+      "terminos": [
+        "jornada",
+        "horario",
+        "duración del trabajo"
+      ],
+      "prioridad": 18,
+      "excluir": [
+        "horario de la micro",
+        "turno médico"
+      ]
+    },
+    {
+      "tema": "Horas extraordinarias",
+      "variantes": [
+        "horas de más",
+        "horitas extras",
+        "horas extra",
+        "horas extras",
+        "sobretiempo",
+        "me hacen quedarme después de la hora",
+        "me quedo hasta tarde en la pega",
+        "trabajo fuera de horario",
+        "laburo extra",
+        "no me pagan las extras",
+        "no me pagan el sobretiempo",
+        "me pagan las horas normales en vez de extras",
+        "me obligan a hacer horas extra"
+      ],
+      "terminos": [
+        "horas extraordinarias",
+        "sobretiempo"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Remuneraciones",
+      "variantes": [
+        "lucas",
+        "plata",
+        "sueldito",
+        "paga",
+        "dinero",
+        "luca"
+      ],
+      "terminos": [
+        "sueldo",
+        "remuneración"
+      ],
+      "prioridad": 18,
+      "requiere_alguno": [
+        "sueldo",
+        "salario",
+        "contrato",
+        "pagan",
+        "pagaron",
+        "pago",
+        "paguen",
+        "deben",
+        "depositan",
+        "depositaron",
+        "descuento",
+        "descontaron",
+        "descuentan",
+        "cobrar",
+        "liquidación",
+        "empleador",
+        "jefe",
+        "pega",
+        "trabajo"
+      ],
+      "excluir": [
+        "plata de una joya",
+        "plata metal",
+        "plata de un préstamo",
+        "luca es mi nombre",
+        "precio del auto",
+        "cuesta",
+        "cuestan"
+      ]
+    },
+    {
+      "tema": "Remuneraciones",
+      "variantes": [
+        "no me depositaron",
+        "no me depositan",
+        "no me depositaron las lucas",
+        "se atrasaron con el sueldo",
+        "me deben el sueldo",
+        "me deben las lucas",
+        "se hacen los lesos con el sueldo",
+        "me pagaron menos",
+        "me pagan menos",
+        "me falta plata en la liquidación",
+        "no me dan liquidación",
+        "liquidación de sueldo",
+        "me sacaron plata del sueldo",
+        "me descontaron del sueldo",
+        "me bajaron el sueldo",
+        "pago a fin de mes",
+        "no me pagaron la quincena",
+        "paga atrasada",
+        "me pagan en cuotas"
+      ],
+      "terminos": [
+        "remuneración",
+        "pago",
+        "sueldo"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Vacaciones y feriado anual",
+      "variantes": [
+        "días de vacaciones",
+        "feriado legal",
+        "días libres de vacaciones",
+        "me niegan las vacaciones",
+        "no me dejan salir de vacaciones",
+        "me deben vacaciones",
+        "vacaciones acumuladas",
+        "vacaciones pendientes",
+        "me quieren cortar las vacaciones",
+        "vacaciones sin pagar",
+        "vacaciones proporcionales"
+      ],
+      "terminos": [
+        "feriado anual",
+        "vacaciones"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Despido y término de contrato",
+      "variantes": [
+        "me cortaron de la pega",
+        "me botaron de la pega",
+        "me mandaron para la casa para siempre",
+        "me mandaron pa la casa y no vuelva",
+        "me dijeron que no vuelva a trabajar",
+        "me dijeron que no fuera más a trabajar",
+        "me echaron cagando",
+        "me echaron sin carta",
+        "me despidieron de palabra",
+        "me dejaron sin pega",
+        "me sacaron de la empresa",
+        "me echaron de un día para otro",
+        "me echaron por whatsapp",
+        "me despidieron por whatsapp",
+        "no me entregaron carta de despido",
+        "me desvincularon"
+      ],
+      "terminos": [
+        "despido",
+        "término de contrato"
+      ],
+      "prioridad": 24
+    },
+    {
+      "tema": "Finiquito e indemnización",
+      "variantes": [
+        "finiquito pendiente",
+        "me deben el finiquito",
+        "no me hacen finiquito",
+        "no me pagaron el finiquito",
+        "no me han pagado el finiquito",
+        "me quieren hacer firmar el finiquito",
+        "me quieren finiquitar",
+        "me pagan los años",
+        "pago por años trabajados",
+        "indemnización por años",
+        "liquidación de término",
+        "reserva de derechos finiquito"
+      ],
+      "terminos": [
+        "finiquito",
+        "indemnización"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Acoso y violencia laboral",
+      "variantes": [
+        "me hace bullying",
+        "me hostiga",
+        "me humillan",
+        "me insultan",
+        "me tratan a garabatos",
+        "me basurea",
+        "me ningunea",
+        "me agarra pal leseo",
+        "me agarran pal leseo",
+        "me trata como las huevas",
+        "me trata como el forro",
+        "me putea a cada rato",
+        "me gritan todos los días",
+        "me tienen mala",
+        "me amenazan en la pega",
+        "me molestan en el trabajo",
+        "acoso en la pega",
+        "maltrato laboral",
+        "violencia en la pega",
+        "ley karin"
+      ],
+      "terminos": [
+        "acoso laboral",
+        "violencia laboral"
+      ],
+      "prioridad": 18,
+      "requiere_alguno": [
+        "trabajo",
+        "pega",
+        "jefe",
+        "jefa",
+        "empresa",
+        "compañero",
+        "compañera",
+        "laboral",
+        "ley karin",
+        "empleador"
+      ],
+      "excluir": [
+        "videojuego",
+        "discord"
+      ]
+    },
+    {
+      "tema": "Protección de maternidad",
+      "variantes": [
+        "estoy encinta",
+        "estoy esperando guagua",
+        "estoy esperando una guagua",
+        "voy a tener guagua",
+        "estoy embarazada",
+        "guagua recién nacida",
+        "permiso para dar pecho",
+        "hora de dar pecho",
+        "hora de lactancia",
+        "permiso pre natal",
+        "permiso post natal",
+        "fuero de embarazo",
+        "me echan embarazada",
+        "sala cuna para mi hijo"
+      ],
+      "terminos": [
+        "embarazo",
+        "protección maternal",
+        "maternidad"
+      ],
+      "prioridad": 18,
+      "requiere_alguno": [
+        "trabajo",
+        "pega",
+        "jefe",
+        "jefa",
+        "empresa",
+        "contrato",
+        "permiso",
+        "fuero",
+        "despido",
+        "empleador",
+        "sala cuna",
+        "lactancia",
+        "pre natal",
+        "post natal",
+        "embarazada"
+      ]
+    },
+    {
+      "tema": "Teletrabajo",
+      "variantes": [
+        "home office",
+        "trabajo desde la casa",
+        "pega desde la casa",
+        "tele trabajo",
+        "trabajo por zoom desde la casa",
+        "me mandan a trabajar desde casa",
+        "me hacen trabajar desde casa",
+        "me contactan fuera de horario teletrabajando"
+      ],
+      "terminos": [
+        "teletrabajo",
+        "trabajo a distancia"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Protección de la vida y salud",
+      "variantes": [
+        "trabajo inseguro",
+        "no me cuidan en la pega",
+        "no toman medidas de seguridad",
+        "condiciones peligrosas en la pega",
+        "riesgo en el lugar de trabajo",
+        "me exponen a peligros",
+        "seguridad en mi trabajo",
+        "no hay medidas de prevención"
+      ],
+      "terminos": [
+        "protección de la vida y salud",
+        "prevención de riesgos"
+      ],
+      "prioridad": 18
+    },
+    {
+      "tema": "Ausencias por enfermedad y licencias médicas",
+      "variantes": [
+        "no fui a trabajar",
+        "no he ido a trabajar",
+        "no voy a trabajar",
+        "no he podido ir a trabajar",
+        "sin ir a trabajar",
+        "no pude ir a trabajar",
+        "no he ido a la pega",
+        "no fui a la pega",
+        "no he podido ir a la pega",
+        "falté a la pega",
+        "falté al trabajo",
+        "falté a trabajar",
+        "falté dos días",
+        "falté un día",
+        "me ausenté del trabajo",
+        "me ausenté de la pega",
+        "llevo días sin trabajar",
+        "estoy con licencia médica",
+        "estoy con licencia",
+        "estoy enfermo y no fui",
+        "estoy enferma y no fui",
+        "licencia por enfermedad",
+        "licencia médica común",
+        "reposo médico"
+      ],
+      "terminos": [
+        "inasistencia",
+        "ausencia justificada",
+        "licencia médica"
+      ],
+      "prioridad": 32,
+      "requiere_alguno": [
+        "enfermo",
+        "enferma",
+        "enfermedad",
+        "licencia",
+        "médico",
+        "médica",
+        "reposo",
+        "justificación",
+        "justificada",
+        "justificado"
+      ],
+      "excluir": [
+        "accidente del trabajo",
+        "accidente laboral",
+        "accidente de trayecto",
+        "enfermedad profesional",
+        "me enfermé por la pega",
+        "me enfermé por el trabajo",
+        "mutual",
+        "achs",
+        "isl",
+        "ist"
+      ],
+      "referencias": [
+        "CodigoTrabajo:160",
+        "CodigoTrabajo:162",
+        "CodigoTrabajo:168"
+      ],
+      "pregunta": "¿La ausencia cuenta con licencia médica u otro respaldo? ¿Avisaste al empleador? No se presume falta injustificada solo por el número de días."
+    },
+    {
+      "tema": "Ausencias por enfermedad y licencias médicas",
+      "variantes": [
+        "no me aceptan la licencia",
+        "me rechazan la licencia común",
+        "mi jefe no recibe la licencia",
+        "no me quieren recibir la licencia",
+        "despido estando con licencia",
+        "me echan estando con licencia",
+        "me echaron por estar enfermo",
+        "me echaron por estar enferma",
+        "me echaron porque falté enfermo",
+        "me amenazan por faltar enfermo",
+        "puedo faltar si estoy enfermo",
+        "puedo faltar si estoy enferma",
+        "no pude trabajar por enfermedad",
+        "falté por enfermedad",
+        "falté porque estaba enfermo",
+        "falté porque estaba enferma",
+        "ausencia por enfermedad"
+      ],
+      "terminos": [
+        "inasistencia",
+        "licencia médica"
+      ],
+      "prioridad": 32,
+      "excluir": [
+        "accidente del trabajo",
+        "accidente laboral",
+        "accidente de trayecto",
+        "enfermedad profesional",
+        "mutual",
+        "achs",
+        "isl",
+        "ist"
+      ],
+      "referencias": [
+        "CodigoTrabajo:160",
+        "CodigoTrabajo:162",
+        "CodigoTrabajo:168"
+      ],
+      "pregunta": "Distingue licencia médica, aviso de ausencia, causal de despido y justificación. La normativa específica de licencias comunes no está completa en esta biblioteca."
+    }
+  ]
+}
