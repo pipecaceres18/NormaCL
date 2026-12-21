@@ -1446,6 +1446,118 @@
         "CodigoTrabajo:168"
       ],
       "pregunta": "Distingue licencia médica, aviso de ausencia, causal de despido y justificación. La normativa específica de licencias comunes no está completa en esta biblioteca."
+    },
+    {
+      "tema": "Accidentes del trabajo y de trayecto",
+      "variantes": [
+        "me asaltaron",
+        "nos asaltaron",
+        "fui asaltado",
+        "fui asaltada",
+        "sufrí un asalto",
+        "sufrí un robo",
+        "me robaron",
+        "nos robaron",
+        "me cogotearon",
+        "me cogotearon para robarme",
+        "me arrebataron el celular",
+        "me quitaron el celular",
+        "me quitaron la cartera",
+        "me quitaron la mochila",
+        "me agredieron",
+        "me atacaron",
+        "me pegaron",
+        "intento de asalto",
+        "robo con violencia",
+        "asalto en el trayecto",
+        "asalto en la vía pública"
+      ],
+      "terminos": [
+        "accidente",
+        "trayecto",
+        "lesión",
+        "agresión"
+      ],
+      "prioridad": 24,
+      "requiere_alguno": [
+        "camino al trabajo",
+        "camino a la pega",
+        "camino a mi trabajo",
+        "camino a mi pega",
+        "yendo al trabajo",
+        "yendo a trabajar",
+        "yendo a la pega",
+        "iba al trabajo",
+        "iba a la pega",
+        "iba a trabajar",
+        "volviendo del trabajo",
+        "volviendo de la pega",
+        "regresando del trabajo",
+        "regresando de la pega",
+        "de vuelta del trabajo",
+        "de vuelta de la pega",
+        "trayecto al trabajo",
+        "trayecto a la pega",
+        "trayecto laboral",
+        "trayecto directo",
+        "accidente de trayecto",
+        "en el trabajo",
+        "en mi trabajo",
+        "en la pega",
+        "en mi pega",
+        "en la empresa",
+        "durante el trabajo",
+        "en mi turno",
+        "mientras trabajaba",
+        "mientras trabajo",
+        "trabajando",
+        "entre dos lugares de trabajo"
+      ],
+      "excluir": [
+        "videojuego",
+        "videojuegos",
+        "minecraft",
+        "película",
+        "películas",
+        "me robaron el sueldo",
+        "me robaron las lucas",
+        "me robaron el finiquito",
+        "me robaron las horas",
+        "me robaron la paga"
+      ]
+    },
+    {
+      "tema": "Accidentes del trabajo y de trayecto",
+      "variantes": [
+        "me caí al salir del trabajo",
+        "me accidenté al salir del trabajo",
+        "me accidenté saliendo de la pega",
+        "me caí camino al trabajo",
+        "me accidenté al salir de la casa al trabajo",
+        "me accidenté entre un trabajo y otro",
+        "me caí entre mis dos trabajos",
+        "me accidenté yendo al segundo trabajo",
+        "me accidenté entre dos pegas",
+        "salí a almorzar y me caí",
+        "salí a comer y me accidenté",
+        "salí a comer y me robaron",
+        "me caí a la hora de almuerzo",
+        "me accidenté a la hora de colación",
+        "me accidenté camino a casa para almorzar",
+        "me caí volviendo de almorzar"
+      ],
+      "terminos": [
+        "accidente",
+        "lesión",
+        "trayecto",
+        "colación"
+      ],
+      "prioridad": 26,
+      "excluir": [
+        "videojuego",
+        "minecraft",
+        "película"
+      ]
     }
   ]
 }

@@ -57,7 +57,7 @@ button:disabled{opacity:.56;cursor:not-allowed}button:focus-visible,a:focus-visi
 @media(max-width:420px){.guided-groups{grid-template-columns:1fr}.group-table th{font-size:.68rem}.group-table td:first-child{font-size:.75rem}}
  
 .nav-links{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.nav-links button{font-size:.88rem;padding:8px 12px}.nav-links[hidden]{display:none}.section-summary{font-size:1.15rem;font-weight:750;cursor:pointer}.quick-disclosure{margin-top:15px}.quick-disclosure summary{font-size:.9rem;font-weight:650;cursor:pointer}.candidate-disclosure{margin:15px 0}.candidate-disclosure>summary{font-weight:650;cursor:pointer;color:var(--accent)}.context-card{border:1px solid var(--line);border-radius:12px;padding:15px;margin:12px 0}.context-card details{margin:8px 0}.context-card .answer-text{margin:8px 0 14px}.nav-links button:disabled{opacity:.55}.guided-field{margin-top:12px}dialog{color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:18px;width:min(540px,92vw);max-height:85vh;overflow:auto;padding:24px;box-shadow:0 20px 60px #0005}dialog::backdrop{background:#0009}.head button{margin-left:auto}@media(max-width:480px){.nav-links{gap:6px}.nav-links button{font-size:.8rem;padding:7px 8px}.actions button{min-width:0}}
-</style></head><body><header><div class="head"><div class="logo" aria-hidden="true">⚖</div><div><div class="brand">NormaCL</div><div class="tagline">La legislación chilena al alcance de todos</div></div><button id="theme">Tema</button></div></header><main><div class="eyebrow">v0.8.1 · Beta prevención y derecho laboral</div><h1>Consulta la normativa chilena</h1><p class="muted">Escribe como hablas. Encuentra artículos del DS 594, Ley 16.744, DS 44 y Código del Trabajo, y consulta sus fundamentos legales.</p><div class="notice" id="status" role="status">Cargando biblioteca…</div><div id="update-banner" class="notice" hidden><span id="update-text"></span> <button type="button" id="update-page">Actualizar aplicación</button></div><nav class="nav-links" aria-label="Secciones"><button type="button" id="go-query">Consulta</button><button type="button" id="go-library">Biblioteca</button><button type="button" id="install-app">Instalar app</button><button type="button" id="go-legal">Aviso legal</button></nav><div class="panel" id="query-panel"><form id="form"><div class="bar"><label for="q">Tu consulta</label><select id="scope" aria-label="Normativa"><option value="">Todas las normas</option><option value="DS594">DS 594</option><option value="Ley16744">Ley 16.744</option><option value="DS44">DS 44</option><option value="CodigoTrabajo">Código del Trabajo</option></select></div><textarea id="q" required maxlength="500" placeholder="Ej.: Mi jefe no me pasa bototos"></textarea><div class="actions"><button class="primary" id="submit" disabled>Consultar normativa</button><button class="ai-button" id="ask-ai" type="button" disabled>✦ Consultar con IA</button><button id="clear" type="button">Limpiar</button></div><div id="ai-access" class="ai-access" hidden><label for="ai-code">Código de acceso beta</label><div class="inline ai-code-row"><input id="ai-code" type="password" maxlength="128" minlength="16" autocomplete="off" placeholder="Código privado de prueba"><button id="ai-forget" type="button">Olvidar</button></div><small>Escribe el código y vuelve a pulsar Consultar con IA. No se guarda en el navegador.</small></div><p class="ai-info" id="ai-info">IA pendiente de activar.</p></form><details class="quick-disclosure"><summary>Historial de esta sesión y sugerencias</summary><div id="examples" aria-label="Accesos rápidos"></div><small>También puedes buscar por norma y artículo (ej.: DS 44 artículo 23).</small></details></div><nav id="result-nav" class="nav-links" hidden aria-label="Acciones de consulta"><button id="edit-query" type="button">✎ Editar consulta</button><button id="previous-result" type="button" disabled>← Resultado anterior</button></nav><section id="ai-response" class="panel ai-panel" tabindex="-1" aria-live="polite" hidden></section><section id="results" class="panel" tabindex="-1" aria-live="polite" hidden></section><details id="library-panel" class="panel"><summary class="section-summary">Biblioteca disponible</summary><div id="catalog"></div><p class="notice">Fuente: Ley Chile – Biblioteca del Congreso Nacional. Índice independiente de texto extraído automáticamente. Las tablas en imagen, las notas marginales y la fidelidad de la extracción deben comprobarse en el PDF. No se comprueba vigencia en tiempo real ni se consultan servicios web de la BCN.</p></details><details id="legal-panel" class="panel"><summary class="section-summary">Aviso legal y privacidad</summary><div id="legal-copy"><p><strong>NormaCL es una herramienta informativa independiente y no oficial.</strong> No emite dictámenes ni garantiza que una situación cumpla la normativa. Revisa el texto oficial y su vigencia; los extractos pueden contener errores de extracción y la IA puede interpretar incorrectamente las normas.</p><p>El buscador local no envía la consulta a Cloudflare. Al elegir la IA se envían la consulta, aclaraciones y fragmentos a Cloudflare para procesarlos. No escribas nombres, RUT, direcciones, teléfonos, correos ni información médica identificable. La consulta y el historial no se guardan en una base de datos de NormaCL. El código beta permanece solo durante la sesión; los reportes registran contadores agregados, sin texto libre. El proveedor puede procesar datos técnicos conforme a sus condiciones.</p><p>Preferencias de tema y versión del aviso se guardan localmente en tu dispositivo. Puedes borrar esos datos desde tu navegador. La instalación no requiere una cuenta de usuario.</p></div></details><footer>NormaCL · Prototipo independiente, no oficial. Buscador local con asistencia de IA opcional (beta). Los extractos y explicaciones no constituyen un dictamen ni una determinación de cumplimiento. No ingreses datos personales. <button id="footer-legal" type="button">Aviso legal</button></footer></main><dialog id="welcome-dialog" aria-labelledby="welcome-title"><h2 id="welcome-title">Antes de usar NormaCL</h2><div id="welcome-copy"></div><button type="button" class="primary" id="accept-legal">He leído el aviso</button></dialog><dialog id="install-dialog" aria-labelledby="install-title"><h2 id="install-title">Instalar NormaCL</h2><p>En iPhone o iPad: abre Safari, usa Compartir, selecciona Agregar a la pantalla de inicio y activa Abrir como app web si aparece.</p><p>En Android o computador: en el menú del navegador, busca Instalar aplicación o Agregar a pantalla de inicio.</p><p>Si tenías la aplicación antigua, instala desde esta versión beta. La antigua puede seguir abriendo su propia página.</p><button id="close-install" type="button">Cerrar</button></dialog><script src="ia-config.js"></script><script id="library-data" type="application/json"></script><script>
+</style></head><body><header><div class="head"><div class="logo" aria-hidden="true">⚖</div><div><div class="brand">NormaCL</div><div class="tagline">La legislación chilena al alcance de todos</div></div><button id="theme">Tema</button></div></header><main><div class="eyebrow">v0.8.3 · Beta prevención y derecho laboral</div><h1>Consulta la normativa chilena</h1><p class="muted">Escribe como hablas. Encuentra artículos del DS 594, Ley 16.744, DS 44 y Código del Trabajo, y consulta sus fundamentos legales.</p><div class="notice" id="status" role="status">Cargando biblioteca…</div><div id="update-banner" class="notice" hidden><span id="update-text"></span> <button type="button" id="update-page">Actualizar aplicación</button></div><nav class="nav-links" aria-label="Secciones"><button type="button" id="go-query">Consulta</button><button type="button" id="go-library">Biblioteca</button><button type="button" id="install-app">Instalar app</button><button type="button" id="go-legal">Aviso legal</button></nav><div class="panel" id="query-panel"><form id="form"><div class="bar"><label for="q">Tu consulta</label><select id="scope" aria-label="Normativa"><option value="">Todas las normas</option><option value="DS594">DS 594</option><option value="Ley16744">Ley 16.744</option><option value="DS44">DS 44</option><option value="CodigoTrabajo">Código del Trabajo</option></select></div><textarea id="q" required maxlength="500" placeholder="Ej.: Mi jefe no me pasa bototos"></textarea><div class="actions"><button class="primary" id="submit" disabled>Consultar normativa</button><button class="ai-button" id="ask-ai" type="button" disabled>✦ Consultar con IA</button><button id="clear" type="button">Limpiar</button></div><div id="ai-access" class="ai-access" hidden><label for="ai-code">Código de acceso beta</label><div class="inline ai-code-row"><input id="ai-code" type="password" maxlength="128" minlength="16" autocomplete="off" placeholder="Código privado de prueba"><button id="ai-forget" type="button">Olvidar</button></div><small>Escribe el código y vuelve a pulsar Consultar con IA. No se guarda en el navegador.</small></div><p class="ai-info" id="ai-info">IA pendiente de activar.</p></form><details class="quick-disclosure"><summary>Historial de esta sesión y sugerencias</summary><div id="examples" aria-label="Accesos rápidos"></div><small>También puedes buscar por norma y artículo (ej.: DS 44 artículo 23).</small></details></div><nav id="result-nav" class="nav-links" hidden aria-label="Acciones de consulta"><button id="edit-query" type="button">✎ Editar consulta</button><button id="previous-result" type="button" disabled>← Resultado anterior</button></nav><section id="ai-response" class="panel ai-panel" tabindex="-1" aria-live="polite" hidden></section><section id="results" class="panel" tabindex="-1" aria-live="polite" hidden></section><details id="library-panel" class="panel"><summary class="section-summary">Biblioteca disponible</summary><div id="catalog"></div><p class="notice">Fuente: Ley Chile – Biblioteca del Congreso Nacional. Índice independiente de texto extraído automáticamente. Las tablas en imagen, las notas marginales y la fidelidad de la extracción deben comprobarse en el PDF. No se comprueba vigencia en tiempo real ni se consultan servicios web de la BCN.</p></details><details id="legal-panel" class="panel"><summary class="section-summary">Aviso legal y privacidad</summary><div id="legal-copy"><p><strong>NormaCL es una herramienta informativa independiente y no oficial.</strong> No emite dictámenes ni garantiza que una situación cumpla la normativa. Revisa el texto oficial y su vigencia; los extractos pueden contener errores de extracción y la IA puede interpretar incorrectamente las normas.</p><p>El buscador local no envía la consulta a Cloudflare. Al elegir la IA se envían la consulta, aclaraciones y fragmentos a Cloudflare para procesarlos. No escribas nombres, RUT, direcciones, teléfonos, correos ni información médica identificable. La consulta y el historial no se guardan en una base de datos de NormaCL. El código beta permanece solo durante la sesión; los reportes registran contadores agregados, sin texto libre. El proveedor puede procesar datos técnicos conforme a sus condiciones.</p><p>Preferencias de tema y versión del aviso se guardan localmente en tu dispositivo. Puedes borrar esos datos desde tu navegador. La instalación no requiere una cuenta de usuario.</p></div></details><footer>NormaCL · Prototipo independiente, no oficial. Buscador local con asistencia de IA opcional (beta). Los extractos y explicaciones no constituyen un dictamen ni una determinación de cumplimiento. No ingreses datos personales. <button id="footer-legal" type="button">Aviso legal</button></footer></main><dialog id="welcome-dialog" aria-labelledby="welcome-title"><h2 id="welcome-title">Antes de usar NormaCL</h2><div id="welcome-copy"></div><button type="button" class="primary" id="accept-legal">He leído el aviso</button></dialog><dialog id="install-dialog" aria-labelledby="install-title"><h2 id="install-title">Instalar NormaCL</h2><p>En iPhone o iPad: abre Safari, usa Compartir, selecciona Agregar a la pantalla de inicio y activa Abrir como app web si aparece.</p><p>En Android o computador: en el menú del navegador, busca Instalar aplicación o Agregar a pantalla de inicio.</p><p>Si tenías la aplicación antigua, instala desde esta versión beta. La antigua puede seguir abriendo su propia página.</p><button id="close-install" type="button">Cerrar</button></dialog><script src="ia-config.js"></script><script id="library-data" type="application/json"></script><script>
 const $=id=>document.getElementById(id), norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9.]+/g,' ').trim();
 const typo={banios:'banos',banio:'bano',bloqeador:'bloqueador',blokador:'bloqueador',estintor:'extintor',estintores:'extintores',trabajdores:'trabajadores',lavtorios:'lavatorios',potavle:'potable',protecion:'proteccion',jfe:'jefe',rathon:'raton',rraton:'raton',cucarachaz:'cucarachas',roedore:'roedores'};
 // Normalización de familias verbales sin modificar la consulta original.
@@ -208,6 +208,46 @@ function analyzeVocabulary(raw){
  const c=lexicalText(raw),groups=vocabulary.filter(g=>g.variants.some(p=>includes(c,p))&&(!g.requires.length||g.requires.some(p=>includes(c,p)))&&!g.excludes.some(p=>includes(c,p)));
  return {groups,terms:[...new Set(groups.flatMap(g=>g.terms))],has:name=>groups.some(g=>g.name===name)};
 }
+// Contexto de hechos delictuales y desplazamientos laborales: no equivale a una calificación.
+function incidentSignals(raw){
+ const c=lexicalText(raw);
+ const assault=/\b(?:asaltaron|asaltado|asaltada|asalto|asaltos|me robaron|nos robaron|le robaron|me cogotearon|cogoteo|me hicieron un lanzazo|me arrebataron|me quitaron (?:el celular|la cartera|la mochila|el bolso)|me agredieron|me atacaron|me pegaron|agresion|robo con violencia|intento de asalto|sufri un robo)\b/.test(c);
+ const injury=/\b(?:accidente|accidentes|accidente de trayecto|accidente laboral|accidentado|accidentada|me cai|se cayo|me resbale|me tropece|me lesione|me golpee|me corte|me fracture|me quebre|me doble|me torci|me esguince|me accidente|me atropellaron|me atropello|choque|chocamos|me chocaron|colision|caida|lesion|me queme|me electrocute|me pegue un porrazo|me di un porrazo|me saque la mugre|me fui de hocico|me saque la cresta|me paso algo|me pasa algo)\b/.test(c);
+ const excluded=/\b(?:videojuego|videojuegos|minecraft|pelicula|peliculas|serie de television|me robaron el sueldo|me robaron las lucas|me robaron el finiquito|me robaron las horas|me robaron la paga|asalto a la propiedad de la empresa)\b/.test(c);
+ const unrelated=/\b(?:en vacaciones|en una fiesta particular|haciendo un tramite personal|paseando por mi cuenta|fuera de mi recorrido laboral)\b/.test(c);
+ const twoJobs=/\b(?:tengo (?:dos|2) (?:trabajos|pegas|empleos)|trabajo en (?:dos|2) (?:partes|lugares|empresas)|dos empleadores|segundo trabajo|segunda pega|otro trabajo|otra pega|entre (?:dos|2) trabajos)\b/.test(c);
+ const betweenJobs=/\b(?:entre (?:dos|2) (?:lugares de trabajo|trabajos|pegas|empleos)|entre (?:un trabajo y (?:el )?otro|una pega y (?:la )?otra|mi primer trabajo y (?:mi )?segundo trabajo|mis dos trabajos|mis 2 trabajos)|(?:entre|de) (?:un trabajo|una pega|mi primer trabajo|mi primera pega|el primer trabajo) (?:y|al|a la|a mi|hacia|hacia mi) (?:otro|otra|segundo trabajo|segunda pega|otro trabajo|otra pega)|(?:sali|saliendo|salgo|salia|al salir|venia) (?:del|de mi|de un|de la) (?:primer trabajo|trabajo|primera pega|pega) (?:y|para|hacia|rumbo a|camino a) (?:fui|iba|voy|me dirigi|irme|ir|yendo)? ?(?:al|a mi|a la)? ?(?:segundo trabajo|segunda pega|otro trabajo|otra pega)|de (?:mi )?trabajo (?:a|al|hacia) (?:mi )?otro trabajo)\b/.test(c);
+ const betweenKnown=betweenJobs||(twoJobs&&/\b(?:de uno al otro|de uno a otro|de uno para el otro|de uno hacia el otro|de una a otra|de una para la otra|entre los dos trabajos|entre las dos pegas|del primero al segundo|de la primera a la segunda|del primer trabajo al segundo|del primer empleo al segundo|sali del primero y|sali del primer trabajo para)\b/.test(c));
+ const workTransfer=/\b(?:entre (?:dos )?(?:sucursales|dependencias|locales|oficinas) de (?:la misma empresa|mi empresa|mi empleador|la empresa)|de un (?:local|recinto|centro de trabajo) a otro de la misma empresa|por encargo de mi (?:jefe|empleador)|por orden de mi (?:jefe|empleador)|en comision de servicio)\b/.test(c);
+ const going=/\b(?:camino (?:a|al|hacia) (?:la pega|el trabajo|mi trabajo|mi pega|trabajo|la oficina|mi oficina)|(?:yendo|iba|ibamos|voy|venia|venimos|andaba) (?:a trabajar|al trabajo|a la pega|hacia el trabajo|a mi trabajo)|(?:al ir|al salir|sali|salia|saliendo) (?:de (?:mi |la )?casa|de (?:mi |el )?domicilio) (?:al trabajo|a trabajar|a la pega|hacia el trabajo|rumbo al trabajo|rumbo a la pega|para (?:ir (?:al trabajo|a la pega)|trabajar))|(?:sali|salia|saliendo|al salir) (?:de (?:mi |la )?casa|de (?:mi |el )?domicilio) (?:camino al trabajo|camino a la pega)|(?:camino|yendo|iba|voy|me dirigia) (?:al|a mi|a la|hacia mi) (?:segundo trabajo|segunda pega)|(?:iba|yendo|venia|voy) en (?:micro|bus|metro|auto|bicicleta|moto|colectivo) (?:al trabajo|a la pega|a trabajar))\b/.test(c);
+ const leaving=/\b(?:al salir|saliendo|sali|salgo|salia|al terminar la jornada|terminando mi turno) (?:del trabajo|de trabajar|de la pega|de mi trabajo|de mi pega|del turno)|\b(?:al salir del trabajo|al salir de la pega|al terminar mi turno|al terminar el turno|a la salida del trabajo|a la salida de la pega)\b/.test(c);
+ const withinWork=/\b(?:dentro de (?:la|mi) (?:empresa|faena|oficina)|dentro del (?:trabajo|recinto)|en el estacionamiento de (?:mi|la) empresa|en el patio de (?:mi|la) empresa)\b/.test(c);
+ const returning=/\b(?:camino (?:desde|del) (?:trabajo|la pega|el trabajo|mi trabajo|mi pega)|(?:volviendo|retornando|regresando|volvia|regresaba|venia|de vuelta) (?:del trabajo|de trabajar|de la pega|de mi trabajo|de mi pega)|camino a (?:mi casa|casa|mi domicilio) (?:desde|despues de salir de) (?:el trabajo|la pega|mi trabajo)|camino a (?:mi casa|casa|mi domicilio) despues del trabajo|(?:de regreso|volvia|iba|yendo|regresaba|camino) (?:a (?:mi )?casa|a mi domicilio) (?:del trabajo|de la pega|desde el trabajo|despues del trabajo))\b/.test(c);
+ const explicitRoute=/\b(?:trayecto|recorrido|viaje) (?:directo|al trabajo|a la pega|hacia el trabajo|desde el trabajo|laboral)|\b(?:accidente de trayecto|accidente del trayecto|trayecto trabajo casa|entre la casa y el trabajo|entre mi casa y la pega)\b/.test(c);
+ const lunch=/\b(?:colacion|almuerzo|almorzar|al almorzar|almorzando|salir a comer|sali a comer|salimos a comer|salir a almorzar|sali a almorzar|sali a comprar almuerzo|fui a comer|fui a almorzar|iba a comer|iba a almorzar|yendo a almorzar|camino a almorzar|hora de comer|hora de almorzar|volviendo de almorzar|volviendo de la colacion|regresando de almorzar)\b/.test(c);
+ const home=/\b(?:mi casa|mi domicilio|casa habitacion|a casa|a la casa|de casa|desde casa|en casa|en la casa)\b/.test(c);
+ const privateHome=/\b(?:dentro de (?:mi |la )?casa|(?:me cai|me accidente|me resbale|me tropece|me asaltaron|me robaron|me lesione|accidente|caida) en (?:mi |la )?casa|(?:me cai|me accidente|accidente|caida) en mi domicilio|en el patio de mi casa|en la escalera de mi casa|en las escaleras de mi casa|en el interior de mi casa)\b/.test(c);
+ const lunchHomeTravel=lunch&&home&&(/\b(?:camino|trayecto|recorrido|en el camino|mientras iba|yendo|iba|volviendo|regresando|volvia|regresaba|de regreso|de vuelta|al salir de mi casa)\b/.test(c)||going||returning)&&!privateHome;
+ const workplace=/\b(?:en (?:la pega|el trabajo|mi trabajo|mi pega|la empresa|mi empresa|la faena|mi faena|el turno|mi turno)|durante (?:el trabajo|mi trabajo|la jornada|mi jornada|el turno|mi turno)|mientras trabajaba|mientras trabajo|trabajando|accidente laboral|accidente del trabajo|accidente de trabajo)\b/.test(c);
+ const event=(assault||injury)&&!excluded;
+ let situation='';
+ // La colación es un supuesto especial. No confundir un accidente en el domicilio con el trayecto.
+ if(event){
+  if(unrelated)situation=(going||returning||explicitRoute||leaving||workplace||betweenKnown||lunch)?'unclear':'';
+  else if(lunch&&privateHome)situation='home_lunch';
+  else if(lunchHomeTravel)situation='lunch_route';
+  else if(lunch&&home)situation='lunch_unclear';
+  else if(lunch)situation='lunch';
+  else if(workTransfer)situation='occasion';
+  else if(betweenKnown)situation='between_jobs';
+  else if(withinWork)situation='work';
+  else if(going||returning||explicitRoute||(leaving&&/\b(?:rumbo a casa|a mi casa|hacia mi casa|camino a casa|camino a mi casa)\b/.test(c)))situation='route';
+  else if(leaving)situation='leaving';
+  else if(workplace)situation='work';
+  else if(twoJobs)situation='two_jobs_unclear';
+ }
+ return {assault:assault&&!excluded,injury:injury&&!excluded,event,excluded,route:['route','between_jobs','lunch_route','leaving'].includes(situation),workplace,lunch,situation};
+}
 function search(raw,useVocabulary=true){
  const clean=intentClean(raw), lexical=useVocabulary?analyzeVocabulary(raw):{groups:[],terms:[],has:()=>false};
  const query=[...new Set(words(clean+' '+lexical.terms.join(' ')).map(stem))];
@@ -219,7 +259,8 @@ function search(raw,useVocabulary=true){
  const active=library.filter(allowed);
  const outside=/\b(videojuego|minecraft|herencia|casino online|casino de apuestas|casino de juegos)\b/.test(clean);
  const computerMouse=/\b(?:raton|mouse)\b.{0,35}\b(?:computador|computadora|pc|usb|inalambrico|cursor|teclado)\b|\b(?:computador|computadora|pc|usb|inalambrico|cursor|teclado)\b.{0,35}\b(?:raton|mouse)\b/.test(clean);
- let matching=themes.filter(t=>!(computerMouse&&t[0]==='Plagas y vectores sanitarios')&&(t[1].split('|').some(p=>includes(clean,p))||lexical.has(t[0])));
+ const incident=incidentSignals(raw);
+ let matching=themes.filter(t=>!(computerMouse&&t[0]==='Plagas y vectores sanitarios')&&(t[1].split('|').some(p=>includes(clean,p))||lexical.has(t[0])||(t[0]==='Accidentes del trabajo y de trayecto'&&incident.situation)));
  if(useVocabulary){
   // Evitar que «barata» como precio o «casino» de apuestas activen una materia sanitaria.
   if(/\b(?:precio|oferta|barato|barata la entrada|barata la ropa|cuesta|cuestan)\b/.test(clean)&&!lexical.has('Plagas y vectores sanitarios')&&!/\b(?:raton|ratones|roedor|roedores|plaga|plagas|cucaracha|cucarachas|insecto|insectos)\b/.test(clean))matching=matching.filter(t=>t[0]!=='Plagas y vectores sanitarios');
@@ -235,6 +276,14 @@ function search(raw,useVocabulary=true){
   return {items,matching:[],query,focus};
  }
  if(outside||(computerMouse&&!matching.length))return {items:[],matching:[],query,outside:true};
+ // Para consultas concretas de lesión/agresión, priorizar los artículos pertinentes.
+ const directIncident=incident.situation&&!queryIntent(raw).dismissal&&!/\b(?:investigar|investigacion|comite|estadisticas|cotizacion|tasa|subsidio|pension)\b/.test(clean);
+ if(directIncident){
+  const topic=themes.find(t=>t[0]==='Accidentes del trabajo y de trayecto');
+  const ids=['5','29','76'];
+  const items=ids.map(id=>active.find(a=>a.normKey==='Ley16744'&&a.id===id&&!a.transitorio&&!a.derogado)).filter(Boolean);
+  return {items,matching:items.length?[topic]:[],query:[...new Set([...query,'accident','trayecto','lesion'])],lexical};
+ }
  const focus=contractClauseIntent(clean+(lexical.has('Remuneraciones')?' sueldo':''));
  if(focus){
   const article=active.find(a=>a.normKey==='CodigoTrabajo'&&a.id==='10'&&!a.transitorio&&!a.derogado);
@@ -431,9 +480,12 @@ function renderBathroomPlan(plan){
 
 function contextualKind(raw){
  const c=norm(raw),allowed=scopeKeys(c);
+ if(/\b(?:videojuego|videojuegos|minecraft)\b/.test(c))return '';
  if(/\b(?:articulo|art\.?)[ ]*\d+\b/.test(c))return '';
  if(pregnancyGap(raw))return 'prenatal';
  if(allowed.has('CodigoTrabajo')&&queryIntent(raw).dismissal&&/\b(?:pelea|pelie|pelee|peleamos|pelear|discusion|discuti|agresion|golpes|golpee|carta|aviso escrito)\b/.test(c))return 'dismissal';
+ const incident=incidentSignals(raw);
+ if(allowed.has('Ley16744')&&incident.situation&&!/\b(?:investigar|investigacion|comite|estadisticas|cotizacion|tasa|subsidio|pension)\b/.test(c))return 'accident';
  if(allowed.has('Ley16744')&&/\b(?:accidente|accidentes|accidente laboral|me accidente|me cai|me corte|me lesione|me golpee)\b/.test(c)&&/\b(?:trabajo|laboral|pega|trayecto|camino|mutual|faena)\b/.test(c)&&!/\b(?:investigar|investigacion|comite|estadisticas|cotizacion|tasa|subsidio|pension)\b/.test(c))return 'accident';
  return '';
 }
@@ -461,18 +513,63 @@ function localRule(key,id,patterns,text){
 }
 function contextResult(kind,raw,confirmed={}){
  const box=el('article',undefined,'context-card');box.id='contextual-result';
- box.append(el('h3','Orientación normativa local'),el('small','Reglas revisadas con la biblioteca de BCN. No se envía esta consulta a la IA. No determina por sí sola la calificación legal.'));
+ box.append(el('h3','Orientación normativa local'),el('small',kind==='accident'?'Sin IA · La calificación corresponde al organismo administrador.':'Reglas revisadas con la biblioteca de BCN. No se envía esta consulta a la IA. No determina por sí sola la calificación legal.'));
  if(Object.values(confirmed).some(Boolean))box.append(el('p','✓ Orientación actualizada con tus respuestas','answer-text'));
  const add=(key,id,patterns,text)=>{const block=localRule(key,id,patterns,text);if(block)box.append(block);else box.append(el('p','No se pudo comprobar el extracto local de '+key+' artículo '+id+'. Verifica la fuente oficial.','notice'))};
  if(kind==='accident'){
-  add('Ley16744','5',[/lesi[oó]n que una persona sufra a causa o con ocasi[oó]n del trabajo/,/trayecto directo/],confirmed.lesion==='no'?'Una caída sin lesión no basta por sí sola para calificar un accidente del trabajo según la definición del artículo 5. La calificación corresponde al organismo competente.':'Una caída podría ser un accidente del trabajo si causa una lesión a causa o con ocasión del trabajo que produzca incapacidad o muerte, según el artículo 5. El trayecto directo también está contemplado. La calificación corresponde al organismo competente.');
-  add('Ley16744','29',[/se otorgar[aá]n gratuitamente/],'Si se configura un accidente laboral o de trayecto cubierto, la víctima tiene derecho a las prestaciones médicas gratuitas previstas en el artículo 29.');
-  add('Ley16744','76',[/entidad empleadora deber[aá] denunciar/,/en caso de accidentes del trabajo fatales y graves/,/suspender de forma inmediata las faenas/],'El empleador debe denunciar de inmediato al organismo administrador los accidentes que puedan causar incapacidad o muerte; si no lo hace, también deben denunciar los sujetos que indica el artículo 76, incluido el accidentado. La suspensión inmediata de las faenas afectadas y la notificación a la Inspección del Trabajo y a la SEREMI de Salud son obligaciones especiales ante accidentes graves o fatales; la evacuación procede si es necesaria. No se presume gravedad por una caída.');
-  if(confirmed.place==='route')box.append(el('p','Informaste que ocurrió en un trayecto directo: revisa esa categoría del artículo 5, sin presumir aún la calificación.','notice'));else if(confirmed.place==='other')box.append(el('p','El lugar y la relación con el trabajo no quedaron establecidos. No corresponde afirmar que es laboral únicamente porque hubo una caída.','notice'));
-  if(confirmed.reported==='no')box.append(el('p','Indicaste que no se ha denunciado: contacta al organismo administrador del seguro y solicita orientación.','notice'));
-  if(confirmed.lesion==='si')box.append(el('p','Indicaste que existe lesión: busca atención oportuna y comunica el hecho al empleador; no se necesita detallar información de salud aquí.','notice'));
-  contextFields(box,kind,raw,confirmed,[['place','¿Dónde ocurrió?',[['work','Durante el trabajo'],['route','En el trayecto directo'],['other','Otra situación'],['unknown','No sé']]],['lesion','¿Hubo una lesión?',[['si','Sí'],['no','No'],['unknown','No sé']]],['reported','¿Fue denunciado al organismo administrador?',[['si','Sí'],['no','No'],['unknown','No sé']]]]);
-  attachFeedback(box,'local','Ley16744:76');
+  const signals=incidentSignals(raw);
+  let situation=signals.situation||'unclear';
+  if(confirmed.place==='route')situation=['between_jobs','lunch_route'].includes(situation)?situation:'route';
+  if(confirmed.place==='work')situation='work';
+  if(confirmed.place==='lunch')situation='lunch';
+  if(confirmed.place==='home')situation='home_lunch';
+  if(confirmed.place==='other'||confirmed.place==='unknown')situation='unclear';
+  const summaries={
+   route:'Podría ser un accidente de trayecto si hubo lesión en el recorrido directo casa-trabajo o entre empleos.',
+   between_jobs:'Podría ser un accidente de trayecto si hubo lesión al desplazarte directamente entre ambos trabajos.',
+   leaving:'Si salías directamente a casa u otro empleo y sufriste una lesión, podría ser un accidente de trayecto.',
+   lunch_route:'Podría ser un accidente de trayecto si hubo lesión al ir o volver directamente de almorzar a tu casa.',
+   lunch:'Podría ser un accidente con ocasión del trabajo si hubo lesión durante tu colación laboral o su recorrido directo (fuera del domicilio).',
+   occasion:'Podría ser un accidente con ocasión del trabajo si sufriste una lesión durante ese desplazamiento laboral.',
+   work:'Podría ser un accidente del trabajo si hubo lesión a causa o con ocasión de tus labores.',
+   two_jobs_unclear:'Tener dos empleos no basta: ¿el accidente ocurrió trabajando o en el recorrido directo entre ambos?',
+   lunch_unclear:'Si el accidente fue camino a tu domicilio para almorzar podría ser de trayecto; si ocurrió dentro de casa, hay que precisar.',
+   home_lunch:'Un accidente doméstico dentro de tu casa no es de trayecto, aunque ocurra durante la colación. Hay que evaluar el vínculo laboral.',
+   unclear:'Necesitamos saber dónde ocurrió y si hubo lesión para orientar sobre un posible accidente laboral o de trayecto.'
+  };
+  const route=['route','between_jobs','lunch_route','leaving'].includes(situation);
+  const lunch=['lunch','lunch_route','lunch_unclear','home_lunch'].includes(situation)||signals.lunch;
+  let summary=summaries[situation]||summaries.unclear;
+  if(confirmed.lesion==='no')summary='Sin lesión física ni afectación psicológica no se puede establecer un accidente cubierto. Si aparecen síntomas, solicita evaluación.';
+  else if(confirmed.place==='other')summary='No se ha establecido el vínculo con el trabajo o un trayecto laboral. No se puede afirmar que sea un accidente cubierto.';
+  // Visible: respuesta breve y acción; el resto queda disponible a un toque.
+  const source=localRule('Ley16744','5',[/lesi[oó]n que una persona sufra a causa o con ocasi[oó]n del trabajo/,/trayecto directo/],summary);
+  if(source)box.append(source);
+  else box.append(el('p','No se pudo comprobar el artículo 5 en la biblioteca local. Revisa la fuente oficial antes de concluir.','notice'),link('Ley 16.744 · BCN ↗','https://www.bcn.cl/leychile/navegar?idNorma=28650'));
+  box.append(el('p',signals.assault?'Ponte a salvo; avisa a tu jefe directo o supervisor y busca atención si la necesitas.':'Avisa a tu jefe directo o supervisor y busca atención si la necesitas.','answer-text'));
+  if(lunch)box.append(link('SUSESO · Criterio sobre accidentes durante la colación ↗','https://www.suseso.gob.cl/613/w3-article-480775.html'));
+  const more=el('details',undefined,'candidate-disclosure');
+  more.append(el('summary','Qué hacer y otros fundamentos'));
+  more.append(el('p','La Ley 16.744 exige una lesión física o psicológica y contempla la incapacidad o muerte. El organismo administrador debe evaluar el caso. Si hay una urgencia, prioriza la atención en el centro asistencial más cercano; no esperes la DIAT.'));
+  if(route||situation==='two_jobs_unclear'||situation==='lunch_unclear'||situation==='unclear'){
+   more.append(el('p','Si el hecho ocurrió en el trayecto, aporta al organismo administrador fecha, lugar, recorrido y medios de prueba disponibles. Si no hay testigos o parte policial, tu declaración detallada puede ser suficiente. No ingreses datos personales en NormaCL.'),link('SUSESO · Qué hacer ante un accidente de trayecto ↗','https://www.suseso.gob.cl/606/w3-article-625959.html'),link('SUSESO · Cómo acreditar el trayecto ↗','https://www.suseso.gob.cl/606/w3-article-40062.html'));
+   if(situation==='between_jobs')more.append(el('p','El artículo 5 relaciona el accidente entre dos lugares de trabajo con el empleo al que te dirigías.','notice'));
+  }
+  if(lunch)more.append(el('p','La colación y el recorrido directo hacia o desde el lugar donde se realiza pueden constituir accidentes con ocasión del trabajo. El recorrido de ida o vuelta al domicilio para almorzar tiene el régimen de trayecto; una caída doméstica dentro de casa es distinta.'),link('SUSESO · Accidentes con ocasión del trabajo ↗','https://www.suseso.gob.cl/613/w3-article-480775.html'),link('SUSESO · Límites de la habitación ↗','https://www.suseso.gob.cl/613/w3-propertyvalue-136441.html'));
+  if(signals.assault)more.append(link('SUSESO · Dictamen 39140-2024 sobre robo en el trayecto ↗','https://www.suseso.gob.cl/612/w3-article-726289.html'),link('SUSESO · Dictamen 41599-2005 sobre asaltos y lesiones ↗','https://www.suseso.gob.cl/612/w3-article-33321.html'));
+  const a29=localRule('Ley16744','29',[/se otorgar[aá]n gratuitamente/],'Si el accidente está cubierto, las prestaciones médicas del artículo 29 son gratuitas.');
+  const a76=localRule('Ley16744','76',[/entidad empleadora deber[aá] denunciar/],'El empleador debe denunciar los accidentes que puedan causar incapacidad o muerte al organismo administrador; el accidentado también puede denunciar si el empleador no lo hizo.');
+  if(a29)more.append(a29);if(a76)more.append(a76);
+  if(route)more.append(el('p','En accidentes de trayecto no se aplican las obligaciones especiales de informar a la Inspección del Trabajo y SEREMI de Salud y suspender faenas por accidentes graves o fatales. Sí debe realizarse la denuncia al organismo administrador.','notice'));
+  else if(['work','occasion','lunch'].includes(situation))more.append(el('p','En accidentes a causa o con ocasión del trabajo graves o fatales existen obligaciones especiales de notificación y, cuando corresponda, suspensión de faenas. No se presume gravedad solo por el relato.','notice'));
+  more.append(link('SUSESO · Obligaciones ante accidentes graves y fatales ↗','https://www.suseso.gob.cl/613/w3-article-481031.html'));
+  if(confirmed.reported==='no')more.append(el('p','Indicaste que no se ha denunciado: contacta al organismo administrador del seguro y solicita orientación.','notice'));
+  box.append(more);
+  const questions=el('details',undefined,'candidate-disclosure');questions.open=false;
+  questions.append(el('summary','Precisar mi caso'));
+  contextFields(box,kind,raw,confirmed,[['place','¿Dónde ocurrió?',[['work','Durante el trabajo'],['route','En el trayecto directo'],['lunch','Durante la colación o su recorrido (fuera del domicilio)'],['home','Dentro de mi domicilio durante la colación'],['other','Otra situación'],['unknown','No sé']]],['lesion','¿Hubo lesión física o afectación psicológica?',[['si','Sí'],['no','No'],['unknown','No sé']]],['reported','¿Fue denunciado al organismo administrador?',[['si','Sí'],['no','No'],['unknown','No sé']]]],questions);
+  box.append(questions);
+  attachFeedback(box,'local','Ley16744:5');
  }else if(kind==='dismissal'){
   const c=norm(raw),fight=/\b(?:pelea|pelie|pelee|peleamos|pelear|discusion|discuti|agresion|golpes|golpee)\b/.test(c);
   if(fight)add('CodigoTrabajo','160',[/conductas indebidas de car[aá]cter grave, debidamente comprobadas/,/V[ií]as de hecho ejercidas/],confirmed.fight==='verbal'?'Una discusión verbal no permite concluir automáticamente que se configura la causal de vías de hecho. El artículo 160 N.º 1 exige conducta grave y debidamente comprobada; deben examinarse la causal y los hechos concretos.':'Una pelea física podría relacionarse con la causal de vías de hecho del artículo 160 N.º 1 letra c), si es una conducta grave y debidamente comprobada. Una discusión verbal es distinta. No se puede afirmar solo por tu relato que el despido sea procedente.');
@@ -496,7 +593,7 @@ function contextResult(kind,raw,confirmed={}){
  }
  return box;
 }
-function contextFields(box,kind,raw,confirmed,fields){
+function contextFields(box,kind,raw,confirmed,fields,mount=box){
  const section=el('section',undefined,'guided-panel'),status=el('p','','muted');status.setAttribute('aria-live','polite');
  section.append(el('h3','Precisemos tu consulta'),el('p','Selecciona antecedentes generales. No necesitas incluir datos personales.','muted'));
  const entries=fields.map(([key,label,opts])=>{const field=optionField(label,[['','Selecciona'],...opts]);field.select.value=confirmed[key]||'';section.append(field.wrap);return [key,field]});
@@ -504,7 +601,7 @@ function contextFields(box,kind,raw,confirmed,fields){
   const next=Object.fromEntries(entries.map(([k,f])=>[k,f.select.value]));
   if(!Object.values(next).some(Boolean)){status.textContent='Selecciona al menos una opción.';return}
   const replacement=contextResult(kind,raw,next);box.replaceWith(replacement);replacement.tabIndex=-1;replacement.focus();replacement.scrollIntoView({block:'start',behavior:'smooth'});
- };section.append(button,status);box.append(section);
+ };section.append(button,status);mount.append(section);
 }
 
 // Respuestas breves, predefinidas y verificadas contra el texto local.
@@ -567,6 +664,8 @@ function localVocabOrientation(raw,s){
  return box;
 }
 function localContextKind(raw,s){
+ if(s.outside)return '';
+ if(incidentSignals(raw).situation&&!s.items.some(a=>a.normKey==='Ley16744'&&a.id==='5')&&!queryIntent(raw).dismissal)return '';
  if(s.lexical?.has('Protección de maternidad')&&/\b(?:estoy encinta|estoy esperando (?:una )?guagua|voy a tener guagua)\b/.test(norm(raw))&&s.items.some(a=>a.normKey==='CodigoTrabajo')&&pregnancyGap(raw+' embarazada'))return 'prenatal';
  if(!s.lexical||!s.lexical.has('Accidentes del trabajo y de trayecto'))return contextualKind(raw);
  if(s.items.some(a=>a.normKey==='Ley16744'&&a.id==='5')&&!/\b(?:investigar|investigacion|comite|estadisticas|cotizacion|tasa|subsidio|pension)\b/.test(norm(raw)))return 'accident';
@@ -595,7 +694,7 @@ function sourceChunks(a){
  return chunks;
 }
 
-const AI_VERSION='normacl-0.8-20261220', APP_RELEASE='0.8.1';
+const AI_VERSION='normacl-0.8-20261220', APP_RELEASE='0.8.3';
 function configuredEndpoint(){
  try{const u=new URL(window.NORMACL_AI_ENDPOINT||'');if(u.protocol==='https:'&&u.hostname.endsWith('.workers.dev')&&u.pathname==='/'&&!u.username&&!u.password&&!u.search&&!u.hash)return u.origin}catch{}return '';
 }
