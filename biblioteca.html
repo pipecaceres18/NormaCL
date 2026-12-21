@@ -57,7 +57,8 @@ button:disabled{opacity:.56;cursor:not-allowed}button:focus-visible,a:focus-visi
 @media(max-width:420px){.guided-groups{grid-template-columns:1fr}.group-table th{font-size:.68rem}.group-table td:first-child{font-size:.75rem}}
  
 .nav-links{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.nav-links button{font-size:.88rem;padding:8px 12px}.nav-links[hidden]{display:none}.section-summary{font-size:1.15rem;font-weight:750;cursor:pointer}.quick-disclosure{margin-top:15px}.quick-disclosure summary{font-size:.9rem;font-weight:650;cursor:pointer}.candidate-disclosure{margin:15px 0}.candidate-disclosure>summary{font-weight:650;cursor:pointer;color:var(--accent)}.context-card{border:1px solid var(--line);border-radius:12px;padding:15px;margin:12px 0}.context-card details{margin:8px 0}.context-card .answer-text{margin:8px 0 14px}.nav-links button:disabled{opacity:.55}.guided-field{margin-top:12px}dialog{color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:18px;width:min(540px,92vw);max-height:85vh;overflow:auto;padding:24px;box-shadow:0 20px 60px #0005}dialog::backdrop{background:#0009}.head button{margin-left:auto}@media(max-width:480px){.nav-links{gap:6px}.nav-links button{font-size:.8rem;padding:7px 8px}.actions button{min-width:0}}
-</style></head><body><header><div class="head"><div class="logo" aria-hidden="true">⚖</div><div><div class="brand">NormaCL</div><div class="tagline">La legislación chilena al alcance de todos</div></div><button id="theme">Tema</button></div></header><main><div class="eyebrow">v0.8.4 · Beta normativa chilena</div><h1>Consulta la normativa chilena</h1><p class="muted">Escribe como hablas. Encuentra artículos del DS 594, Ley 16.744, DS 44, Código del Trabajo y Constitución Política, y consulta sus fundamentos legales.</p><div class="notice" id="status" role="status">Cargando biblioteca…</div><div id="update-banner" class="notice" hidden><span id="update-text"></span> <button type="button" id="update-page">Actualizar aplicación</button></div><nav class="nav-links" aria-label="Secciones"><button type="button" id="go-query">Consulta</button><button type="button" id="go-library">Biblioteca</button><button type="button" id="install-app">Instalar app</button><button type="button" id="go-legal">Aviso legal</button></nav><div class="panel" id="query-panel"><form id="form"><div class="bar"><label for="q">Tu consulta</label><select id="scope" aria-label="Normativa"><option value="">Todas las normas</option><option value="DS594">DS 594</option><option value="Ley16744">Ley 16.744</option><option value="DS44">DS 44</option><option value="CodigoTrabajo">Código del Trabajo</option><option value="Constitucion">Constitución Política</option></select></div><textarea id="q" required maxlength="500" placeholder="Ej.: Mi jefe no me pasa bototos"></textarea><div class="actions"><button class="primary" id="submit" disabled>Consultar normativa</button><button class="ai-button" id="ask-ai" type="button" disabled>✦ Consultar con IA</button><button id="clear" type="button">Limpiar</button></div><div id="ai-access" class="ai-access" hidden><label for="ai-code">Código de acceso beta</label><div class="inline ai-code-row"><input id="ai-code" type="password" maxlength="128" minlength="16" autocomplete="off" placeholder="Código privado de prueba"><button id="ai-forget" type="button">Olvidar</button></div><small>Escribe el código y vuelve a pulsar Consultar con IA. No se guarda en el navegador.</small></div><p class="ai-info" id="ai-info">IA pendiente de activar.</p></form><details class="quick-disclosure"><summary>Historial de esta sesión y sugerencias</summary><div id="examples" aria-label="Accesos rápidos"></div><small>También puedes buscar por norma y artículo (ej.: DS 44 artículo 23).</small></details></div><nav id="result-nav" class="nav-links" hidden aria-label="Acciones de consulta"><button id="edit-query" type="button">✎ Editar consulta</button><button id="previous-result" type="button" disabled>← Resultado anterior</button></nav><section id="ai-response" class="panel ai-panel" tabindex="-1" aria-live="polite" hidden></section><section id="results" class="panel" tabindex="-1" aria-live="polite" hidden></section><details id="library-panel" class="panel"><summary class="section-summary">Biblioteca disponible</summary><div id="catalog"></div><p class="notice">Fuente: Ley Chile – Biblioteca del Congreso Nacional. Índice independiente de texto extraído automáticamente. Las tablas en imagen, las notas marginales y la fidelidad de la extracción deben comprobarse en el PDF. No se comprueba vigencia en tiempo real ni se consultan servicios web de la BCN.</p></details><details id="legal-panel" class="panel"><summary class="section-summary">Aviso legal y privacidad</summary><div id="legal-copy"><p><strong>NormaCL es una herramienta informativa independiente y no oficial.</strong> No emite dictámenes ni garantiza que una situación cumpla la normativa. Revisa el texto oficial y su vigencia; los extractos pueden contener errores de extracción y la IA puede interpretar incorrectamente las normas.</p><p>El buscador local no envía la consulta a Cloudflare. Al elegir la IA se envían la consulta, aclaraciones y fragmentos a Cloudflare para procesarlos. No escribas nombres, RUT, direcciones, teléfonos, correos ni información médica identificable. La consulta y el historial no se guardan en una base de datos de NormaCL. El código beta permanece solo durante la sesión; los reportes registran contadores agregados, sin texto libre. El proveedor puede procesar datos técnicos conforme a sus condiciones.</p><p>Preferencias de tema y versión del aviso se guardan localmente en tu dispositivo. Puedes borrar esos datos desde tu navegador. La instalación no requiere una cuenta de usuario.</p></div></details><footer>NormaCL · Prototipo independiente, no oficial. Buscador local con asistencia de IA opcional (beta). Los extractos y explicaciones no constituyen un dictamen ni una determinación de cumplimiento. No ingreses datos personales. <button id="footer-legal" type="button">Aviso legal</button></footer></main><dialog id="welcome-dialog" aria-labelledby="welcome-title"><h2 id="welcome-title">Antes de usar NormaCL</h2><div id="welcome-copy"></div><button type="button" class="primary" id="accept-legal">He leído el aviso</button></dialog><dialog id="install-dialog" aria-labelledby="install-title"><h2 id="install-title">Instalar NormaCL</h2><p>En iPhone o iPad: abre Safari, usa Compartir, selecciona Agregar a la pantalla de inicio y activa Abrir como app web si aparece.</p><p>En Android o computador: en el menú del navegador, busca Instalar aplicación o Agregar a pantalla de inicio.</p><p>Si tenías la aplicación antigua, instala desde esta versión beta. La antigua puede seguir abriendo su propia página.</p><button id="close-install" type="button">Cerrar</button></dialog><script src="ia-config.js"></script><script id="library-data" type="application/json"></script><script>
+.share-actions{display:flex;flex-wrap:wrap;gap:8px}.share-trigger{margin:.25rem 0 .7rem;display:inline-flex;align-items:center;gap:6px;font-size:.9rem;padding:8px 12px}.share-preview{min-height:180px;max-height:40vh;resize:vertical;white-space:pre-wrap;line-height:1.45;font-size:.92rem}.share-status{min-height:1.3em;font-size:.87rem}@media print{.share-trigger,#share-dialog{display:none!important}}
+</style></head><body><header><div class="head"><div class="logo" aria-hidden="true">⚖</div><div><div class="brand">NormaCL</div><div class="tagline">La legislación chilena al alcance de todos</div></div><button id="theme">Tema</button></div></header><main><div class="eyebrow">v0.8.5 · Beta normativa chilena</div><h1>Consulta la normativa chilena</h1><p class="muted">Escribe como hablas. Encuentra artículos del DS 594, Ley 16.744, DS 44, Código del Trabajo y Constitución Política, y consulta sus fundamentos legales.</p><div class="notice" id="status" role="status">Cargando biblioteca…</div><div id="update-banner" class="notice" hidden><span id="update-text"></span> <button type="button" id="update-page">Actualizar aplicación</button></div><nav class="nav-links" aria-label="Secciones"><button type="button" id="go-query">Consulta</button><button type="button" id="go-library">Biblioteca</button><button type="button" id="install-app">Instalar app</button><button type="button" id="go-legal">Aviso legal</button></nav><div class="panel" id="query-panel"><form id="form"><div class="bar"><label for="q">Tu consulta</label><select id="scope" aria-label="Normativa"><option value="">Todas las normas</option><option value="DS594">DS 594</option><option value="Ley16744">Ley 16.744</option><option value="DS44">DS 44</option><option value="CodigoTrabajo">Código del Trabajo</option><option value="Constitucion">Constitución Política</option></select></div><textarea id="q" required maxlength="500" placeholder="Ej.: Mi jefe no me pasa bototos"></textarea><div class="actions"><button class="primary" id="submit" disabled>Consultar normativa</button><button class="ai-button" id="ask-ai" type="button" disabled>✦ Consultar con IA</button><button id="clear" type="button">Limpiar</button></div><div id="ai-access" class="ai-access" hidden><label for="ai-code">Código de acceso beta</label><div class="inline ai-code-row"><input id="ai-code" type="password" maxlength="128" minlength="16" autocomplete="off" placeholder="Código privado de prueba"><button id="ai-forget" type="button">Olvidar</button></div><small>Escribe el código y vuelve a pulsar Consultar con IA. No se guarda en el navegador.</small></div><p class="ai-info" id="ai-info">IA pendiente de activar.</p></form><details class="quick-disclosure"><summary>Historial de esta sesión y sugerencias</summary><div id="examples" aria-label="Accesos rápidos"></div><small>También puedes buscar por norma y artículo (ej.: DS 44 artículo 23).</small></details></div><nav id="result-nav" class="nav-links" hidden aria-label="Acciones de consulta"><button id="edit-query" type="button">✎ Editar consulta</button><button id="previous-result" type="button" disabled>← Resultado anterior</button></nav><section id="ai-response" class="panel ai-panel" tabindex="-1" aria-live="polite" hidden></section><section id="results" class="panel" tabindex="-1" aria-live="polite" hidden></section><details id="library-panel" class="panel"><summary class="section-summary">Biblioteca disponible</summary><div id="catalog"></div><p class="notice">Fuente: Ley Chile – Biblioteca del Congreso Nacional. Índice independiente de texto extraído automáticamente. Las tablas en imagen, las notas marginales y la fidelidad de la extracción deben comprobarse en el PDF. No se comprueba vigencia en tiempo real ni se consultan servicios web de la BCN.</p></details><details id="legal-panel" class="panel"><summary class="section-summary">Aviso legal y privacidad</summary><div id="legal-copy"><p><strong>NormaCL es una herramienta informativa independiente y no oficial.</strong> No emite dictámenes ni garantiza que una situación cumpla la normativa. Revisa el texto oficial y su vigencia; los extractos pueden contener errores de extracción y la IA puede interpretar incorrectamente las normas.</p><p>El buscador local no envía la consulta a Cloudflare. Al elegir la IA se envían la consulta, aclaraciones y fragmentos a Cloudflare para procesarlos. No escribas nombres, RUT, direcciones, teléfonos, correos ni información médica identificable. La consulta y el historial no se guardan en una base de datos de NormaCL. El código beta permanece solo durante la sesión; los reportes registran contadores agregados, sin texto libre. El proveedor puede procesar datos técnicos conforme a sus condiciones.</p><p>Preferencias de tema y versión del aviso se guardan localmente en tu dispositivo. Puedes borrar esos datos desde tu navegador. La instalación no requiere una cuenta de usuario.</p></div></details><footer>NormaCL · Prototipo independiente, no oficial. Buscador local con asistencia de IA opcional (beta). Los extractos y explicaciones no constituyen un dictamen ni una determinación de cumplimiento. No ingreses datos personales. <button id="footer-legal" type="button">Aviso legal</button></footer></main><dialog id="welcome-dialog" aria-labelledby="welcome-title"><h2 id="welcome-title">Antes de usar NormaCL</h2><div id="welcome-copy"></div><button type="button" class="primary" id="accept-legal">He leído el aviso</button></dialog><dialog id="install-dialog" aria-labelledby="install-title"><h2 id="install-title">Instalar NormaCL</h2><p>En iPhone o iPad: abre Safari, usa Compartir, selecciona Agregar a la pantalla de inicio y activa Abrir como app web si aparece.</p><p>En Android o computador: en el menú del navegador, busca Instalar aplicación o Agregar a pantalla de inicio.</p><p>Si tenías la aplicación antigua, instala desde esta versión beta. La antigua puede seguir abriendo su propia página.</p><button id="close-install" type="button">Cerrar</button></dialog><dialog id="share-dialog" aria-labelledby="share-title"><h2 id="share-title">Compartir respuesta</h2><p class="muted">Revisa el contenido antes de enviarlo. No se incluye tu pregunta original ni el código beta. Si hay datos personales en la respuesta, retíralos.</p><label for="share-preview">Texto para compartir</label><textarea id="share-preview" class="share-preview" rows="8" spellcheck="false"></textarea><div class="share-actions"><button id="share-native" class="primary" type="button">Compartir</button><button id="share-copy" type="button">Copiar texto</button><button id="share-close" type="button">Cerrar</button></div><p class="share-status muted" id="share-status" role="status" aria-live="polite"></p></dialog><script src="ia-config.js"></script><script id="library-data" type="application/json"></script><script>
 const $=id=>document.getElementById(id), norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9.]+/g,' ').trim();
 const typo={banios:'banos',banio:'bano',bloqeador:'bloqueador',blokador:'bloqueador',estintor:'extintor',estintores:'extintores',trabajdores:'trabajadores',lavtorios:'lavatorios',potavle:'potable',protecion:'proteccion',jfe:'jefe',rathon:'raton',rraton:'raton',cucarachaz:'cucarachas',roedore:'roedores'};
 // Normalización de familias verbales sin modificar la consulta original.
@@ -285,6 +286,33 @@ function constitutionalExcerpt(a,nums){
  const first=segs[0].pagina,last=segs[segs.length-1].pagina;
  return {text:'Artículo 19.- La Constitución asegura a todas las personas:\n\n[…]\n\n'+segs.map(s=>s.texto).join('\n\n'),page:first,pageLabel:first===last?String(first):first+'–'+last,numbers:nums};
 }
+// Situaciones de seguridad del lugar de trabajo, no accidentes ya ocurridos.
+// Las alertas son condicionales: el relato no determina por sí solo la gravedad.
+function workplaceSafetyIntent(raw){
+ const c=lexicalText(raw);
+ if(/\b(?:videojuego|videojuegos|minecraft|pelicula|simulacro|simulacros)\b/.test(c))return '';
+ const work=/\b(?:trabaj\w*|pega|empresa|empleador|jefe|supervisor|faena|puesto|bodega|oficina|local|turno|recinto|centro laboral|laboral|labores|taller|galpon|planta|sucursal)\b/.test(c);
+ if(!work)return '';
+ const onsite=/\b(?:en (?:mi |el |la )?(?:trabajo|pega|empresa|faena|oficina|bodega|local|recinto|puesto)|(?:mi |nuestra |el |la )?(?:area|zona|lugar|puesto|centro) de trabajo|(?:bodega|oficina|empresa|faena|local) (?:esta|se |quedo)|trabajar (?:en|con|bajo|sobre)|nos hacen trabajar|nos obligan a trabajar)\b/.test(c);
+ const elsewhere=/\b(?:camino al trabajo|camino a la pega|trayecto|no puedo (?:ir|llegar) (?:al trabajo|a trabajar|a la pega)|no pude (?:ir|llegar) (?:al trabajo|a trabajar|a la pega)|no (?:fui|llegue) (?:al trabajo|a la pega)|(?:mi|la) casa (?:se inundo|inundada|esta inundada)|se inundo (?:mi|la) casa|inundacion en (?:mi|la) casa|caminos cortados)\b/.test(c);
+ if(elsewhere&&!onsite)return '';
+ // Si ocurrió una lesión concreta, la orientación de accidentes tiene prioridad.
+ if(/\b(?:me cai|nos caimos|me resbale|me tropece|me lesione|me fracture|me electrocute|me queme|me corte|me accidente|sufri un accidente|tuve un accidente)\b/.test(c))return '';
+ if(queryIntent(raw).dismissal)return '';
+ const flood=/\b(?:inund\w*|aneg\w*|pasad[oa]s? a agua|se llovio|se llueve|se llovieron|filtracion(?:es)? de agua|goteras?|entro agua|entra agua|se metio (?:el )?agua|agua (?:hasta|acumulada|estancada|por todo)|(?:piso|suelo|pasillo|area|bodega|oficina|local|puesto) (?:esta |quedo )?mojad[oa]s?|trabajar (?:bajo (?:la )?lluvia|en (?:la )?lluvia|con lluvia intensa|con (?:el piso lleno de |el piso cubierto de )?agua|a la intemperie con lluvia))\b/.test(c);
+ if(flood)return 'flood';
+ if(/\b(?:cables? (?:pelados?|expuestos?|mojados?|sumergidos?)|enchufes? (?:mojados?|sumergidos?|quemados?)|descargas? electricas?|riesgo electrico|riesgo de electrocucion|electricidad (?:cerca|en contacto) (?:de |con )?agua|agua (?:cerca de|en contacto con) (?:enchufes|cables|electricidad))\b/.test(c))return 'electrical';
+ if(/\b(?:pisos? resbaladizos?|suelos? resbaladizos?|pisos? peligrosos?|riesgo de caida|riesgo de resbalar|aguas servidas|aguas contaminadas|rebalse de alcantarillado|techo (?:a punto de caer|se esta cayendo)|riesgo de derrumbe|fuga de gas|olor a gas|salidas? de emergencia bloqueadas?)\b/.test(c))return 'hazard';
+ if(/\b(?:riesgo grave e inminente|riesgo inminente|condiciones inseguras|condiciones peligrosas|peligro grave|peligro para (?:mi|nuestra|la) (?:vida|salud|integridad)|obligan a trabajar (?:con riesgo|en peligro)|no es seguro trabajar|trabajar sin seguridad|trabajar en condiciones de riesgo|derecho a interrumpir (?:las |mis |nuestras )?labores)\b/.test(c))return 'hazard';
+ return '';
+}
+const SAFETY_REFS=['CodigoTrabajo:184 bis','CodigoTrabajo:184','DS44:18','DS594:3','DS594:5','DS594:7','DS594:36','DS594:37','DS594:39','DS44:19'];
+const SAFETY_TOPIC=['Seguridad del lugar de trabajo y derecho a interrumpir labores','',SAFETY_REFS,'Identifica si sigue existiendo un peligro para la vida o salud y qué medidas tomó el empleador.'];
+function constitutionFallback(clean,constitutional=false){
+ // En búsqueda libre, la Constitución requiere una señal de materia constitucional
+ // o una selección explícita; coincidencias de palabras laborales no bastan.
+ return constitutional||/\b(?:constitucional(?:es)?|presidente de la republica|congreso nacional|senado|senadores|camara de diputados|diputados|tribunal constitucional|estado de excepcion|contraloria general|nacionalidad chilena|ciudadania|poder constituyente|soberania nacional|garantias constitucionales)\b/.test(clean);
+}
 function search(raw,useVocabulary=true){
  const clean=intentClean(raw), lexical=useVocabulary?analyzeVocabulary(raw):{groups:[],terms:[],has:()=>false};
  const query=[...new Set(words(clean+' '+lexical.terms.join(' ')).map(stem))];
@@ -320,12 +348,17 @@ function search(raw,useVocabulary=true){
  const constitutionalTopic=constitutionTopic(clean,constitutional);
  // Derechos constitucionales inequívocos tienen una ruta propia; no desplazar
  // consultas laborales concretas cuando se menciona un derecho como contexto.
- if(constitutionalTopic&&active.some(a=>a.normKey==='Constitucion')&&(constitutional||!matching.length||/\b(?:que es|que dice|que significa|en que consiste)\b/.test(clean))){
+ if(constitutionalTopic&&(!workplaceSafetyIntent(raw)||constitutional)&&active.some(a=>a.normKey==='Constitucion')&&(constitutional||!matching.length||/\b(?:que es|que dice|que significa|en que consiste)\b/.test(clean))){
   const [id,num]=constitutionalTopic;
   const a=active.find(a=>a.normKey==='Constitucion'&&a.id===id&&!a.transitorio&&!a.derogado);
   if(a)return {items:[a],matching:[],query,focus:num?{constitutionNumbers:[num]}:null,constitutionalTopic:true,lexical};
  }
  if((outside&&!constitutional)||(computerMouse&&!matching.length))return {items:[],matching:[],query,outside:true};
+ const safety=workplaceSafetyIntent(raw);
+ if(safety&&!constitutional){
+  const items=SAFETY_REFS.map(ref=>{const [key,id]=ref.split(':');return active.find(a=>a.normKey===key&&a.id===id&&!a.transitorio&&!a.derogado)}).filter(Boolean);
+  if(items.length)return {items,matching:[SAFETY_TOPIC],query:[...new Set([...query,...words('riesgo grave inminente vida salud seguridad interrumpir suspender labores evacuacion').map(stem)])],safety,lexical};
+ }
  // Para consultas concretas de lesión/agresión, priorizar los artículos pertinentes.
  const directIncident=incident.situation&&!queryIntent(raw).dismissal&&!/\b(?:investigar|investigacion|comite|estadisticas|cotizacion|tasa|subsidio|pension)\b/.test(clean);
  if(directIncident&&!constitutional){
@@ -363,7 +396,7 @@ function search(raw,useVocabulary=true){
  // Búsqueda abierta: una coincidencia aislada no basta para afirmar relevancia.
  const informative=terms.filter(t=>!generic.has(t)&&df.has(t)&&!['44','594','16744','16.744'].includes(t));
  const technical=new Set('asbesto bencina gasolina oxigeno arsenico mercurio plomo cadmio radiacion humedad drenaje pavimento alcantarillado residuos toxicidad hipobaria vibracion vibraciones soldadura campamento campamentos'.split(' ').map(stem));
- const rank=indexed.filter(({a})=>allowed(a)&&!a.transitorio&&!a.derogado&&!a.id.startsWith("decreto ")).map(({a,set})=>{const hits=informative.filter(t=>set.has(t));const v=hits.reduce((sum,t)=>sum+Math.log(1+library.length/(1+(df.get(t)||0))),0);return {a,v,hits}}).filter(x=>x.hits.length>=2&&x.v>=5||x.hits.length===1&&technical.has(x.hits[0])&&x.v>=2.8).sort((a,b)=>b.v-a.v);
+ const rank=indexed.filter(({a})=>allowed(a)&&(a.normKey!=='Constitucion'||constitutionFallback(clean,constitutional))&&!a.transitorio&&!a.derogado&&!a.id.startsWith("decreto ")).map(({a,set})=>{const hits=informative.filter(t=>set.has(t));const v=hits.reduce((sum,t)=>sum+Math.log(1+library.length/(1+(df.get(t)||0))),0);return {a,v,hits}}).filter(x=>x.hits.length>=2&&x.v>=5||x.hits.length===1&&technical.has(x.hits[0])&&x.v>=2.8).sort((a,b)=>b.v-a.v);
  return {items:rank.map(x=>x.a).slice(0,8),matching:constitutional?[]:matching,query:terms,lexical};
 }
 // Tabla DS 594 art. 23: leer las filas del JSON y comprobar que coinciden con
@@ -532,6 +565,7 @@ function contextualKind(raw){
  const c=norm(raw),allowed=scopeKeys(c);
  if(/\b(?:videojuego|videojuegos|minecraft)\b/.test(c))return '';
  if(/\b(?:articulo|art\.?)[ ]*\d+\b/.test(c)||constitutionalRequest(c)||$('scope').value==='Constitucion')return '';
+ if(workplaceSafetyIntent(raw)&&['CodigoTrabajo','DS44','DS594'].some(k=>allowed.has(k)))return 'safety';
  if(pregnancyGap(raw))return 'prenatal';
  if(allowed.has('CodigoTrabajo')&&queryIntent(raw).dismissal&&/\b(?:pelea|pelie|pelee|peleamos|pelear|discusion|discuti|agresion|golpes|golpee|carta|aviso escrito)\b/.test(c))return 'dismissal';
  const incident=incidentSignals(raw);
@@ -566,7 +600,61 @@ function contextResult(kind,raw,confirmed={}){
  box.append(el('h3','Orientación normativa local'),el('small',kind==='accident'?'Sin IA · La calificación corresponde al organismo administrador.':'Reglas revisadas con la biblioteca de BCN. No se envía esta consulta a la IA. No determina por sí sola la calificación legal.'));
  if(Object.values(confirmed).some(Boolean))box.append(el('p','✓ Orientación actualizada con tus respuestas','answer-text'));
  const add=(key,id,patterns,text)=>{const block=localRule(key,id,patterns,text);if(block)box.append(block);else box.append(el('p','No se pudo comprobar el extracto local de '+key+' artículo '+id+'. Verifica la fuente oficial.','notice'))};
- if(kind==='accident'){
+ if(kind==='safety'){
+  const hazard=workplaceSafetyIntent(raw),allowed=scopeKeys(norm(raw));
+  const ct=allowed.has('CodigoTrabajo'),ds44=allowed.has('DS44'),ds594=allowed.has('DS594');
+  const rightText='Si tienes motivos razonables para considerar que seguir trabajando implica un riesgo grave e inminente para tu vida o salud, no estás obligado a continuar: puedes interrumpir las labores y salir si es necesario. Avisa al empleador lo antes posible; no pueden perjudicarte por ejercer legítimamente este derecho.';
+  const p184=[/medidas necesarias para proteger eficazmente la vida y salud/,/condiciones adecuadas de higiene y seguridad/];
+  const pBis=[/derecho a interrumpir sus labores/,/motivos razonables/,/dar cuenta de ese hecho al empleador dentro del m[aá]s breve plazo/,/no podr[aá]n sufrir perjuicio o menoscabo/,/suspensi[oó]n inmediata de las faenas afectadas/];
+  const p18=[/derecho a interrumpir sus labores/,/motivos razonables/,/dar cuenta de ese hecho a la entidad empleadora dentro del m[aá]s breve plazo/,/no podr[aá]n sufrir perjuicio o menoscabo/,/suspensi[oó]n inmediata de las faenas afectadas/];
+  const p3=[/condiciones sanitarias y ambientales necesarias para proteger la vida y la salud/];
+  const p37=[/Deber[aá] suprimirse en los lugares de trabajo cualquier factor de peligro/];
+  const refs=[];
+  const primary=ct?localRule('CodigoTrabajo','184 bis',pBis,rightText):ds44?localRule('DS44','18',p18,rightText):null;
+  if(primary){box.append(primary);refs.push(ct?'CodigoTrabajo:184 bis':'DS44:18')}
+  else if(ct||ds44)box.append(el('p','No pude verificar localmente la disposición sobre el derecho a interrumpir labores. Consulta el artículo 184 bis del Código del Trabajo o el artículo 18 del DS 44 en BCN.','notice'));
+  if(ct&&primary){
+   const duty=localRule('CodigoTrabajo','184',p184,'El empleador debe mantener condiciones seguras.');
+   if(duty)box.append(duty);
+   const evacuation=localRule('CodigoTrabajo','184 bis',[/suspensi[oó]n inmediata de las faenas afectadas y la evacuaci[oó]n de los trabajadores/,/riesgo no se pueda eliminar o atenuar/],'Si el riesgo grave e inminente no se puede eliminar o atenuar, debe suspender las faenas afectadas y evacuar.');
+   if(evacuation)box.append(evacuation);
+  }else if(ds44&&primary){
+   const duty=localRule('DS44','18',[/suspensi[oó]n inmediata de las faenas afectadas y su evacuaci[oó]n/,/riesgo no se pueda eliminar o atenuar/],'Si el riesgo grave e inminente no se puede eliminar o atenuar, el empleador debe suspender las faenas afectadas y evacuar.');
+   if(duty)box.append(duty);
+  }
+  if(ds594&&!primary){
+   const general=localRule('DS594','3',p3,'El empleador debe mantener condiciones sanitarias y ambientales que protejan tu vida y salud. Las condiciones peligrosas deben evaluarse y corregirse.');
+   if(general){box.append(general);refs.push('DS594:3')}
+   const danger=localRule('DS594','37',p37,'Deben suprimirse los factores de peligro que afecten la salud o integridad física y mantenerse vías de evacuación seguras.');
+   if(danger)box.append(danger);
+   box.append(el('p','Para determinar cuándo puedes interrumpir las labores, consulta también el artículo 184 bis del Código del Trabajo y el artículo 18 del DS 44.','notice'));
+  }
+  if(hazard==='flood')box.append(el('p','Una inundación no determina automáticamente un riesgo grave e inminente. Si hay agua cerca de instalaciones eléctricas, contaminación o salidas inseguras, evita exponerte y avisa de inmediato a tu supervisor o empleador.','notice'));
+  else if(hazard==='electrical')box.append(el('p','Evita acercarte o manipular cables, enchufes o equipos mojados o deteriorados. Informa al empleador y solicita que el personal competente evalúe el riesgo antes de ingresar.','notice'));
+  else box.append(el('p','Avisa a tu supervisor o empleador. Evita exponerte al peligro y solicita que se evalúe y corrija la condición insegura.','notice'));
+  if(confirmed.condition==='electric')box.append(el('p','Si hay agua en contacto o cerca de electricidad, no ingreses ni manipules los equipos mojados. Aléjate por una ruta segura y avisa de inmediato.','answer-text'));
+  if(confirmed.condition==='contamination')box.append(el('p','Si hay aguas servidas o contaminadas evita el contacto. Informa la situación para que se evalúe el riesgo y se realice un saneamiento seguro.','notice'));
+  if(confirmed.condition==='exit')box.append(el('p','Si las salidas están comprometidas, no uses rutas inundadas o peligrosas; sigue las instrucciones de emergencia y avisa al responsable de seguridad.','notice'));
+  if(confirmed.condition==='slip')box.append(el('p','Un piso mojado o resbaladizo es una condición que debe evaluarse y corregirse; por sí sola no demuestra que exista riesgo grave e inminente.','notice'));
+  if(confirmed.condition==='controlled')box.append(el('p','Si el agua fue retirada, el peligro fue eliminado o atenuado y las condiciones son seguras, la inundación previa no autoriza automáticamente a dejar de trabajar.','notice'));
+  const more=el('details',undefined,'candidate-disclosure');more.append(el('summary','Qué hacer y otros fundamentos'));
+  if(ds44&&ct){const d=localRule('DS44','18',p18,'El DS 44 también regula el deber de informar, suspender y evacuar cuando corresponda, y el derecho a interrumpir labores ante riesgo grave e inminente.');if(d)more.append(d)}
+  if(ds594){
+   const a3=localRule('DS594','3',p3,'La empresa debe mantener condiciones sanitarias y ambientales que protejan la vida y salud.');
+   const a5=localRule('DS594','5',[/s[oó]lidos y no resbaladizos/,/operaciones o el proceso expongan a la humedad del piso/],'Los pisos deben ser, en general, sólidos y no resbaladizos. Si las operaciones o el proceso exponen a humedad, se requieren sistemas de drenaje u otros medios de protección.');
+   const a7=localRule('DS594','7',[/f[aá]cil y seguro desplazamiento/],'Los pisos y pasillos deben permitir el desplazamiento seguro, también durante emergencias.');
+   const a37=localRule('DS594','37',p37,'Deben suprimirse los factores de peligro y garantizar vías de evacuación seguras.');
+   const a39=localRule('DS594','39',[/instalaciones el[eé]ctricas y de gas/,/protegidas y mantenidas/],'Las instalaciones eléctricas y de gas deben cumplir las normas de la autoridad competente.');
+   for(const d of [a3,a5,a7,a37,a39])if(d)more.append(d);
+  }
+  if(ds44){const d=localRule('DS44','19',[/planes de gesti[oó]n, reducci[oó]n y respuesta de los riesgos/],'El empleador debe contar con planes de gestión y respuesta a emergencias, catástrofes o desastres.');if(d)more.append(d)}
+  if(ct||ds44)more.append(link('Dirección del Trabajo · Derecho a interrumpir labores ↗','https://www.dt.gob.cl/portal/1628/w3-article-118447.html'));
+  box.append(more);
+  const questions=el('details',undefined,'candidate-disclosure');questions.append(el('summary','Mejorar la respuesta'));
+  contextFields(box,kind,raw,confirmed,[['condition','¿Qué condición existe actualmente?',[['electric','Agua cerca de electricidad o cables peligrosos'],['contamination','Aguas servidas o contaminadas'],['exit','Salidas o vías de evacuación inseguras'],['slip','Piso mojado o resbaladizo'],['controlled','El riesgo fue corregido'],['unknown','Otra situación / no sé']]]],questions);
+  box.append(questions);
+  attachFeedback(box,refs.length?'local':'sin_respuesta',refs[0]||'sin_referencia');
+ }else if(kind==='accident'){
   const signals=incidentSignals(raw);
   let situation=signals.situation||'unclear';
   if(confirmed.place==='route')situation=['between_jobs','lunch_route'].includes(situation)?situation:'route';
@@ -746,13 +834,90 @@ function localVocabOrientation(raw,s){
 }
 function localContextKind(raw,s){
  if(s.outside||s.items.length&&s.items.every(a=>a.normKey==='Constitucion'))return '';
+ if(s.safety)return 'safety';
  if(incidentSignals(raw).situation&&!s.items.some(a=>a.normKey==='Ley16744'&&a.id==='5')&&!queryIntent(raw).dismissal)return '';
  if(s.lexical?.has('Protección de maternidad')&&/\b(?:estoy encinta|estoy esperando (?:una )?guagua|voy a tener guagua)\b/.test(norm(raw))&&s.items.some(a=>a.normKey==='CodigoTrabajo')&&pregnancyGap(raw+' embarazada'))return 'prenatal';
  if(!s.lexical||!s.lexical.has('Accidentes del trabajo y de trayecto'))return contextualKind(raw);
  if(s.items.some(a=>a.normKey==='Ley16744'&&a.id==='5')&&!/\b(?:investigar|investigacion|comite|estadisticas|cotizacion|tasa|subsidio|pension)\b/.test(norm(raw)))return 'accident';
  return contextualKind(raw);
 }
-function render(raw){const r=$('results');r.replaceChildren();r.hidden=false;r.append(el('h2','Resultado de consulta'),el('p',raw,'muted'));const s=search(raw);last=s.items;const kind=localContextKind(raw,s);if(kind){const g=contextResult(kind,raw);if(kind==='prenatal')g.id='prenatal-gap';r.append(g);if(kind==='prenatal'){r.focus();r.scrollIntoView({block:'start',behavior:'smooth'});return}}const sanitary=bathroomPlan(raw,s);if(sanitary)r.append(renderBathroomPlan(sanitary));const orientation=!kind&&!sanitary?(localConstitutionOrientation(raw,s)||localVocabOrientation(raw,s)):null;if(orientation)r.append(orientation);if(!last.length){r.append(el('p','No encontré coincidencias suficientemente relevantes. Describe la situación con más detalle (qué ocurre y en qué condiciones) o consulta el texto oficial. La biblioteca contiene DS 594, Ley 16.744, DS 44, Código del Trabajo y Constitución Política; esto no significa que no exista una disposición aplicable.','answer-text'));r.append(link('Buscar en Ley Chile ↗','https://www.bcn.cl/leychile/'));attachFeedback(r,'sin_respuesta');r.focus();return}const candidates=el('details',undefined,'candidate-disclosure');candidates.open=!kind&&!sanitary&&!orientation?.dataset.verifiedGuidance;candidates.append(el('summary','Fundamentos normativos y artículos relacionados'));r.append(candidates);candidates.append(el('div',s.focus&&last.length===1?'Artículo pertinente · extracto de la norma':'Artículos candidatos · no es una interpretación jurídica','eyebrow'));if(s.matching.length){candidates.append(el('p','Materias identificadas: '+s.matching.map(t=>t[0]).join(' · '),'muted'));for(const t of s.matching)candidates.append(el('p','Para precisar: '+t[3],'notice'))}candidates.append(el('p',s.focus&&last.length===1?'Se muestra la disposición específica del texto legal.':`${last.length} coincidencias priorizadas. El fragmento destacado se recupera directamente del documento.`,'muted'));const list=el('div');candidates.append(list);const items=last.slice();let shown=0;function add(){for(const a of items.slice(shown,shown+4)){const card=el('article',undefined,'resultcard');card.append(el('h3',metas[a.normKey].norma+' · '+(a.normKey==='Constitucion'&&a.transitorio?'Disposición transitoria '+a.articulo:'Artículo '+a.articulo+(a.transitorio?' transitorio':''))));const meta=metas[a.normKey];const ext=excerpt(a,s.query,s.focus);if(a.normKey==='CodigoTrabajo'&&['22','22 bis'].includes(a.id))card.append(el('p','Atención: la Nota del artículo indica reducción gradual de la Ley 21.561. Desde 26/04/2026 y hasta 25/04/2028, el límite ordinario general es 42 horas semanales; las 40 horas rigen desde 26/04/2028, sin perjuicio de regímenes especiales. Ver nota editorial en el texto y verificar vigencia.','warning'));if(meta.fin_vigencia_documento)card.append(el('p','Fin de vigencia de esta versión según PDF: '+meta.fin_vigencia_documento+'. Verificar versión aplicable en BCN.','badge'));card.append(el('div','Extracto de texto'+(ext.numbers?.length?' · '+(ext.numbers.length===1?'Numeral ':'Numerales ')+ext.numbers.join(', '):'')+' · pág. '+(ext.pageLabel||ext.page),'badge'),legalText('p',ext.text,'answer-text excerpt'));if(a.paginas_con_imagen.length)card.append(el('p','Este artículo contiene tablas o fórmulas gráficas no indexadas. Abre el PDF original, páginas '+a.paginas_con_imagen.join(', ')+'.','warning'));const d=el('details');d.append(el('summary','Ver texto extraído y páginas'));for(const seg of a.segmentos){d.append(el('div','Página '+seg.pagina+(seg.tipo==='nota'?' · Nota editorial':seg.tipo==='encabezado'?' · Encabezado':seg.tipo==='cierre'?' · Cierre':''),'badge'),seg.tipo==='texto'?legalText('p',seg.texto,'fulltext'):el('p',seg.texto,seg.tipo==='imagen'?'warning':'fulltext legal-note'))}card.append(d);const links=el('div',undefined,'source inline');links.append(link('Fuente BCN ↗',a.normKey==='CodigoTrabajo'&&a.id==='10'&&!a.transitorio?'https://www.bcn.cl/leychile/navegar?idNorma=207436&idParte=8511834':meta.url_consulta));if(!$('library-data').textContent.trim())links.append(link('PDF · página '+ext.page+' ↗',meta.archivo_original+'#page='+ext.page));card.append(links,el('small','Fuente: Ley Chile – Biblioteca del Congreso Nacional · versión del documento '+meta.version_documento+' · PDF '+meta.fecha_generacion_pdf));list.append(card)}shown+=4;more.hidden=shown>=items.length}const more=el('button','Ver más artículos');more.id='more';more.onclick=add;candidates.append(more);add();if(!sanitary&&!kind)attachFeedback(r,'local',reportRef(items[0]));r.focus();r.scrollIntoView({block:'start',behavior:'smooth'})}
+
+// Exportación local: toma valores renderizados (incluidos cálculos actualizados).
+// No incluye la pregunta original, código, formulario, valoraciones ni texto libre de aclaración.
+function shareTag(n){return String(n?.tagName||n?.tag||'').toUpperCase()}
+function shareClass(n,c){return String(n?.className||'').split(/\s+/).includes(c)}
+function shareText(n){return String(n?.textContent||'').replace(/[ \t]+/g,' ').replace(/ *\n */g,'\n').trim()}
+function shareNodes(n){return Array.from(n?.children||[])}
+function shareFind(n,p){return shareNodes(n).flatMap(c=>[...(p(c)?[c]:[]),...shareFind(c,p)])}
+function shareURL(n){const href=n?.getAttribute?.('href')||n?.href||'';try{const url=new URL(href);return url.protocol==='https:'?url.href:''}catch{return ''}}
+function shareCompose(area,mode){
+ const lines=[],seenRefs=new Set();
+ function push(t){if(t)lines.push(t)}
+ function ref(n){const url=shareURL(n);if(!url)return;const key=shareText(n)+'|'+url;if(!seenRefs.has(key)){seenRefs.add(key);push(shareText(n).replace(/\s*↗$/,'')+': '+url)}}
+ function walk(n){
+  const tag=shareTag(n);
+  if(n.hidden||['BUTTON','INPUT','SELECT','TEXTAREA','LABEL','FORM','OPTION'].includes(tag)||['share-trigger','guided-panel','feedback-panel','feedback-buttons','result-query','candidate-disclosure','ai-disclaimer','fulltext','ai-quote'].some(c=>shareClass(n,c)))return;
+  if(tag==='DETAILS'){
+   // Los extractos largos no acompañan cada respuesta: se conserva la referencia y su URL oficial.
+   const summary=shareNodes(n).find(x=>shareTag(x)==='SUMMARY');
+   if(summary)push(shareText(summary));
+   for(const a of shareFind(n,x=>shareTag(x)==='A'))ref(a);
+   for(const small of shareFind(n,x=>shareTag(x)==='SMALL'))push(shareText(small));
+   return;
+  }
+  if(tag==='A'){ref(n);return}
+  if(tag==='TR'){push(shareNodes(n).map(shareText).filter(Boolean).join(' | '));return}
+  if(['P','H3','H4','SMALL','LI','SUMMARY','DIV'].includes(tag)&&(!shareNodes(n).length||tag==='P'||tag==='LI'||tag==='SMALL'||tag==='H3'||tag==='H4'||tag==='SUMMARY')){
+   push((tag==='LI'?'• ':'')+shareText(n));return;
+  }
+  for(const child of shareNodes(n))walk(child);
+ }
+ push('NormaCL · '+(mode==='ia'?'Explicación asistida por IA':'Orientación normativa local'));
+ const children=shareNodes(area);
+ const primary=children.filter(n=>shareClass(n,'context-card')||shareClass(n,'sanitary-plan')||mode==='ia'&&shareClass(n,'ai-claim'));
+ if(primary.length){for(const n of primary)walk(n)}
+ else{
+  const cards=shareFind(area,n=>shareClass(n,'resultcard')).slice(0,3);
+  for(const n of children.filter(n=>shareTag(n)==='P'&&!shareClass(n,'result-query')||shareTag(n)==='A'))walk(n);
+  if(cards.length){
+   push('Extractos normativos relacionados (no constituyen una conclusión jurídica):');
+   for(const card of cards){
+    for(const n of shareNodes(card))if(shareTag(n)!=='DETAILS')walk(n);
+   }
+   if(shareFind(area,n=>shareClass(n,'resultcard')).length>3)push('Se muestran hasta tres coincidencias en este texto compartido; revisa las demás en la aplicación.');
+  }
+ }
+ if(mode==='ia')push('Interpretación asistida por IA; comprueba la norma y sus condiciones.');
+ push('NormaCL es una herramienta informativa independiente, no oficial. Verifica vigencia y aplicación en BCN.');
+ return lines.filter(x=>x&&x!=='• ').join('\n\n');
+}
+function shareButton(area,mode){const b=el('button','Compartir respuesta','share-trigger');b.type='button';b.onclick=()=>openShare(area,mode);return b}
+function openShare(area,mode){
+ const d=$('share-dialog'),preview=$('share-preview');
+ preview.value=shareCompose(area,mode);
+ $('share-status').textContent='';
+ $('share-native').hidden=typeof navigator.share!=='function';
+ if(d.showModal){if(!d.open)d.showModal()}else d.setAttribute('open','');
+ if(typeof navigator.share!=='function')$('share-status').textContent='Puedes copiar el texto y pegarlo en WhatsApp, correo u otra aplicación.';
+}
+function setupShare(){
+ const close=()=>{const d=$('share-dialog');if(d.close)d.close();else d.removeAttribute('open');$('share-preview').value='';$('share-status').textContent=''};
+ $('share-close').onclick=close;
+ $('share-dialog').addEventListener('close',()=>{$('share-preview').value='';$('share-status').textContent=''});
+ $('share-native').onclick=async()=>{
+  const preview=$('share-preview'),status=$('share-status');
+  if(!preview.value.trim()){status.textContent='No hay texto para compartir.';return}
+  if(typeof navigator.share!=='function'){status.textContent='Compartir no está disponible. Usa Copiar texto.';return}
+  try{await navigator.share({title:'NormaCL · Respuesta',text:preview.value});close()}
+  catch(e){status.textContent=e?.name==='AbortError'?'Se canceló el envío.':'No se pudo abrir el menú de compartir. Usa Copiar texto.'}
+ };
+ $('share-copy').onclick=async()=>{
+  const preview=$('share-preview'),status=$('share-status');if(!preview.value.trim()){status.textContent='No hay texto para copiar.';return}
+  try{if(!navigator.clipboard?.writeText)throw Error('clipboard');await navigator.clipboard.writeText(preview.value);status.textContent='Texto copiado. Puedes pegarlo donde quieras.'}
+  catch{preview.focus();preview.select?.();try{if(document.execCommand?.('copy')){status.textContent='Texto copiado. Puedes pegarlo donde quieras.';return}}catch{}status.textContent='Mantén presionado el texto seleccionado y elige Copiar.'}
+ };
+}
+function render(raw){const r=$('results');r.replaceChildren();r.hidden=false;r.append(el('h2','Resultado de consulta'),el('p',raw,'muted result-query'),shareButton(r,'local'));const s=search(raw);last=s.items;const kind=localContextKind(raw,s);if(kind){const g=contextResult(kind,raw);if(kind==='prenatal')g.id='prenatal-gap';r.append(g);if(kind==='prenatal'){r.focus();r.scrollIntoView({block:'start',behavior:'smooth'});return}}const sanitary=bathroomPlan(raw,s);if(sanitary)r.append(renderBathroomPlan(sanitary));const orientation=!kind&&!sanitary?(localConstitutionOrientation(raw,s)||localVocabOrientation(raw,s)):null;if(orientation)r.append(orientation);if(!last.length){r.append(el('p','No encontré coincidencias suficientemente relevantes. Describe la situación con más detalle (qué ocurre y en qué condiciones) o consulta el texto oficial. La biblioteca contiene DS 594, Ley 16.744, DS 44, Código del Trabajo y Constitución Política; esto no significa que no exista una disposición aplicable.','answer-text'));r.append(link('Buscar en Ley Chile ↗','https://www.bcn.cl/leychile/'));attachFeedback(r,'sin_respuesta');r.focus();return}const candidates=el('details',undefined,'candidate-disclosure');candidates.open=!kind&&!sanitary&&!orientation?.dataset.verifiedGuidance;candidates.append(el('summary','Fundamentos normativos y artículos relacionados'));r.append(candidates);candidates.append(el('div',s.focus&&last.length===1?'Artículo pertinente · extracto de la norma':'Artículos candidatos · no es una interpretación jurídica','eyebrow'));if(s.matching.length){candidates.append(el('p','Materias identificadas: '+s.matching.map(t=>t[0]).join(' · '),'muted'));for(const t of s.matching)candidates.append(el('p','Para precisar: '+t[3],'notice'))}candidates.append(el('p',s.focus&&last.length===1?'Se muestra la disposición específica del texto legal.':`${last.length} coincidencias priorizadas. El fragmento destacado se recupera directamente del documento.`,'muted'));const list=el('div');candidates.append(list);const items=last.slice();let shown=0;function add(){for(const a of items.slice(shown,shown+4)){const card=el('article',undefined,'resultcard');card.append(el('h3',metas[a.normKey].norma+' · '+(a.normKey==='Constitucion'&&a.transitorio?'Disposición transitoria '+a.articulo:'Artículo '+a.articulo+(a.transitorio?' transitorio':''))));const meta=metas[a.normKey];const ext=excerpt(a,s.query,s.focus);if(a.normKey==='CodigoTrabajo'&&['22','22 bis'].includes(a.id))card.append(el('p','Atención: la Nota del artículo indica reducción gradual de la Ley 21.561. Desde 26/04/2026 y hasta 25/04/2028, el límite ordinario general es 42 horas semanales; las 40 horas rigen desde 26/04/2028, sin perjuicio de regímenes especiales. Ver nota editorial en el texto y verificar vigencia.','warning'));if(meta.fin_vigencia_documento)card.append(el('p','Fin de vigencia de esta versión según PDF: '+meta.fin_vigencia_documento+'. Verificar versión aplicable en BCN.','badge'));card.append(el('div','Extracto de texto'+(ext.numbers?.length?' · '+(ext.numbers.length===1?'Numeral ':'Numerales ')+ext.numbers.join(', '):'')+' · pág. '+(ext.pageLabel||ext.page),'badge'),legalText('p',ext.text,'answer-text excerpt'));if(a.paginas_con_imagen.length)card.append(el('p','Este artículo contiene tablas o fórmulas gráficas no indexadas. Abre el PDF original, páginas '+a.paginas_con_imagen.join(', ')+'.','warning'));const d=el('details');d.append(el('summary','Ver texto extraído y páginas'));for(const seg of a.segmentos){d.append(el('div','Página '+seg.pagina+(seg.tipo==='nota'?' · Nota editorial':seg.tipo==='encabezado'?' · Encabezado':seg.tipo==='cierre'?' · Cierre':''),'badge'),seg.tipo==='texto'?legalText('p',seg.texto,'fulltext'):el('p',seg.texto,seg.tipo==='imagen'?'warning':'fulltext legal-note'))}card.append(d);const links=el('div',undefined,'source inline');links.append(link('Fuente BCN ↗',a.normKey==='CodigoTrabajo'&&a.id==='10'&&!a.transitorio?'https://www.bcn.cl/leychile/navegar?idNorma=207436&idParte=8511834':meta.url_consulta));if(!$('library-data').textContent.trim())links.append(link('PDF · página '+ext.page+' ↗',meta.archivo_original+'#page='+ext.page));card.append(links,el('small','Fuente: Ley Chile – Biblioteca del Congreso Nacional · versión del documento '+meta.version_documento+' · PDF '+meta.fecha_generacion_pdf));list.append(card)}shown+=4;more.hidden=shown>=items.length}const more=el('button','Ver más artículos');more.id='more';more.onclick=add;candidates.append(more);add();if(!sanitary&&!kind)attachFeedback(r,'local',reportRef(items[0]));r.focus();r.scrollIntoView({block:'start',behavior:'smooth'})}
 async function init(){try{const raw=$('library-data').textContent.trim();const keys=['DS594','Ley16744','DS44','CodigoTrabajo','Constitucion'];const payloads=raw?JSON.parse(raw):await Promise.all(keys.map(k=>fetch('./'+k+'.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(k+' HTTP '+r.status);return r.json()})));library=[];for(const [i,payload] of payloads.entries()){const k=keys[i];if(!Array.isArray(payload.articulos)||!payload.articulos.length)throw Error('Biblioteca vacía: '+k);metas[k]=payload.metadata;for(const [aiOrdinal,a] of payload.articulos.entries())library.push({...a,normKey:k,aiOrdinal});const block=el('div',undefined,'resultcard');block.append(el('h3',payload.metadata.norma),el('p',payload.metadata.titulo),el('p','Versión indicada: '+payload.metadata.version_documento+' · PDF generado '+payload.metadata.fecha_generacion_pdf+' · '+payload.articulos.length+' registros'+(payload.metadata.fin_vigencia_documento?' · fin de vigencia de versión: '+payload.metadata.fin_vigencia_documento:''),'muted'));const links=el('div',undefined,'inline');links.append(link('BCN ↗',payload.metadata.url_consulta));if(!raw)links.append(link('PDF de referencia ↗',payload.metadata.archivo_original));block.append(links);$('catalog').append(block)}indexed=library.map(a=>({a,set:new Set(words(a.segmentos.filter(s=>s.tipo==='texto').map(s=>s.texto.split(/\n\s*(?:PARRAFO|T\s*I\s*T\s*U\s*L\s*O|NOTA)\b/i)[0]).join(' ')).map(stem))}));df.clear();for(const {set} of indexed)for(const t of set)df.set(t,(df.get(t)||0)+1);let dictionaryStatus='';
  try{const res=await fetch('./normacl-vocabulario.json',{cache:'no-store',credentials:'omit'});if(!res.ok)throw Error('HTTP '+res.status);setVocabulary(await res.json())}catch{dictionaryStatus=' · Vocabulario ampliado no disponible; búsqueda básica activa.'}
  $('status').textContent=`Biblioteca local: 5 normas · ${library.length} registros. Fuente local BCN. Verifica la vigencia en el texto oficial.`+dictionaryStatus;$('submit').disabled=false;setupAI();}catch(e){$('status').textContent='No se pudo cargar la biblioteca: '+e.message+'. Comprueba que los 5 JSON están en la misma carpeta que biblioteca.html y abre la página desde GitHub Pages.'}}
@@ -775,7 +940,7 @@ function sourceChunks(a){
  return chunks;
 }
 
-const AI_VERSION='normacl-0.8.4-20261221', APP_RELEASE='0.8.4';
+const AI_VERSION='normacl-0.8.4-20261221', APP_RELEASE='0.8.5';
 function configuredEndpoint(){
  try{const u=new URL(window.NORMACL_AI_ENDPOINT||'');if(u.protocol==='https:'&&u.hostname.endsWith('.workers.dev')&&u.pathname==='/'&&!u.username&&!u.password&&!u.search&&!u.hash)return u.origin}catch{}return '';
 }
@@ -810,7 +975,7 @@ function selectAIChunks(raw,local){
  const direct=/\b(?:articulo|art\.?)[ ]*\d+|\bdisposicion(?:es)?\s+transitorias?\s*(?:numero\s*)?\d+/.test(clean);
  if(direct&&!local.items.length)return [];
  const intent=queryIntent(raw);
- const strict=direct||local.constitutionalTopic||Boolean(local.focus)||(intent.matrix&&!intent.small&&local.matching?.length===1);
+ const strict=direct||local.safety||local.constitutionalTopic||Boolean(local.focus)||(intent.matrix&&!intent.small&&local.matching?.length===1);
  let priority=local.items.slice();
  // Una disputa sobre el pago no se debe confundir con la mera existencia del contrato.
  if(!strict&&allowed.has('CodigoTrabajo')&&/\b(?:no me pagan|no nos pagan|me pagan menos|me pagaron menos|me pagan tarde|me deben|no me pago|me descuentan|me descontaron|me rebajaron)\b/.test(clean)){
@@ -824,7 +989,7 @@ function selectAIChunks(raw,local){
  if(!terms.length&&!local.items.length)return [];
  const weights=new Map(terms.map(t=>[t,Math.min(5,Math.log(1+library.length/(1+(df.get(t)||0))))]));
  const rightAllowed=c=>!local.focus?.constitutionNumbers||c.a.normKey==='Constitucion'&&c.a.id==='19'&&local.focus.constitutionNumbers.includes(c.numeral);
- const ranked=buildAIIndex().filter(c=>rightAllowed(c)&&allowed.has(c.a.normKey)&&(!strict||localRanks.has(c.a))&&(!c.a.derogado||direct)&&(!c.a.transitorio||direct)).map(c=>{
+ const ranked=buildAIIndex().filter(c=>rightAllowed(c)&&allowed.has(c.a.normKey)&&(c.a.normKey!=='Constitucion'||direct||local.constitutionalTopic||constitutionFallback(clean,constitutionalRequest(clean)||$('scope').value==='Constitucion'))&&(!strict||localRanks.has(c.a))&&(!c.a.derogado||direct)&&(!c.a.transitorio||direct)).map(c=>{
    const rank=localRanks.get(c.a),hits=terms.filter(t=>c.set.has(t));
    const score=hits.reduce((s,t)=>s+(weights.get(t)||0),0)+(rank===undefined?0:Math.max(1,22-rank*2))+(c.columns&&rank!==undefined?0.3:0);
    return {c,rank,hits:hits.length,score};
@@ -953,6 +1118,7 @@ function displayAI(data,chunks,raw=''){
    }
   }
  }
+ area.append(shareButton(area,'ia'));
  const normDetails=$('results').querySelector?.('.candidate-disclosure');if(normDetails)normDetails.open=false;
  for(const claim of data.claims){
   const block=el('article',undefined,'ai-claim');
@@ -1069,6 +1235,6 @@ function setupInstall(){
  $('update-page').onclick=()=>{if(release&&confirm('La consulta actual y el código beta de esta sesión se borrarán. ¿Actualizar?'))location.href='./biblioteca.html?v='+encodeURIComponent(release)};
  checkVersion();document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkVersion()});
 }
-setupNotice();setupInstall();
+setupNotice();setupInstall();setupShare();
 init();
 </script></body></html>
